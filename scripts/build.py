@@ -62,9 +62,11 @@ DATA = {lang:json.loads((ROOT/'content'/f'{lang}.json').read_text()) for lang in
 LEGACY = json.loads((ROOT/'content/legacy.json').read_text())
 ARTICLE_DATA = {'circulation':'circulationArticle','place':'placeArticle','space':'spaceArticle','repertoire2':'repertoireArticle'}
 BLOG_POST_KEYS = {'edition_editorial','research_editorial','plague_editorial','form_editorial'}
+BLOG_POSTS = DATA['pt'].pop('blogPosts', [])
 
 def published_posts(d):
- return [post for post in d.get('blogPosts',[]) if post.get('publishDate','9999-12-31') <= BUILD_DATE]
+ if d.get('lang') != 'pt': return []
+ return [post for post in BLOG_POSTS if post.get('publishDate','9999-12-31') <= BUILD_DATE]
 def blog_post(d,key):
  return next((post for post in published_posts(d) if post['key']==key),None)
 def site_update_label(lang):
