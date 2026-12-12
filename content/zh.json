@@ -55,8 +55,8 @@
     "intro": "一家位于巴西贝洛奥里藏特的独立出版社。让书籍、影像和研究以不同方式与读者相遇。",
     "feature": "新书筹备中",
     "featureText": "十三首诗与三篇文学随笔。铁、玻璃、飞行、光和纸，引出关于身体、知识与变化的问题。",
-    "catalogTitle": "两部作品，多种入口。",
-    "catalogIntro": "研究、诗歌、随笔与影像：了解已出版书籍和正在筹备的作品。",
+    "catalogTitle": "三部作品，多种入口。",
+    "catalogIntro": "目录收录葡萄牙语扩充版、英文初版，以及一部正在筹备中的诗歌与文学随笔作品。",
     "journalTitle": "书页之间的工作",
     "journalIntro": "编辑选择、阅读笔记与影像之间的关系。在这里，关注一本书如何成形。",
     "aboutTitle": "从贝洛奥里藏特，\n走向新的阅读。",
@@ -206,7 +206,7 @@
   },
   "catalog": {
     "title": "走进一本书，\n不只有一种方式。",
-    "intro": "研究、文学与影像。每部作品都有介绍、阅读资料与出版状态说明。",
+    "intro": "三部作品，三条出版路径：葡萄牙语扩充版、英文初版，以及正在筹备中的 Todos ou nenhum? 第一卷。",
     "linesTitle": "相遇的方向",
     "lines": [
       [
@@ -224,7 +224,7 @@
     ],
     "availableLabel": "现已出版",
     "featureTitle": "了解葡萄牙语第二版。",
-    "featureText": "Notas sobre cuidado, risco e conhecimento 以修订增补版重新与读者见面。174页精装本可直接向出版社订购。",
+    "featureText": "这不仅是翻译：葡萄牙语版经过修订与扩充，成为一部独立作品。174页精装本汇集历史随笔、研究、诗歌与影像。",
     "sampleCta": "打开试读",
     "nextLabel": "准备中",
     "nextTitle": "下一本书已经在形成。",
@@ -424,11 +424,11 @@
     "intro": "作者、编辑、米纳斯吉拉斯联邦大学历史专业本科生。在巴西贝洛奥里藏特生活与工作。",
     "paragraphs": [
       "她的研究联系健康史、机构、记忆与口述历史。2022年12月至2025年11月，她获得 CNPq/UFMG 本科研究资助，研究 Hospital Eduardo de Menezes（FHEMIG）的机构史及其对卫生危机的应对。",
-      "她创立了 Fóscolo & Company Edições，并著有 Notes on Care, Risk & Knowledge。在 Todos ou nenhum? 第一卷中，诗歌与文学随笔将物质、身体与知识联系起来。",
+      "她创立了 Fóscolo & Company Edições，并出版三部作品：葡萄牙语扩充版 Notas sobre cuidado, risco e conhecimento；其英文初版 Notes on Care, Risk & Knowledge；以及仍在筹备中的 Todos ou nenhum? 第一卷。Notes 的两个版本是不同作品，拥有各自的文本、语言与出版路径。",
       "她的工作还涉及教师培养、文化导览与研究的公共传播。2026年，她在 Casa do Baile 完成文化教育与导览实习；该文化场馆隶属贝洛奥里藏特市文化基金会。"
     ],
     "researchTitle": "进行中的研究",
-    "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 从历史角度研究分类、文献记录与科学知识传播。",
+    "researchText": "“I Have Sent You the Bill”: Who Could Act on Plague News in London, 1593? 是一个正在开展的研究项目，关注书信、鼠疫消息的传播，以及1593年伦敦收信人可以采取的行动。",
     "orcid": "查看 ORCID",
     "workTitle": "工作方向",
     "workItems": [
@@ -446,7 +446,7 @@
       ]
     ],
     "circulationTitle": "正在传播的研究",
-    "circulationText": "近期报告与项目涉及 UCL Institute of the Americas、SHOT 与 ASEH，把健康、科学、环境与公共史联系起来。"
+    "circulationText": "2026年，她在 UCL Institute of the Americas 和 SHOT 发表研究，并参加 SHOT 的三场专题讨论。关于 Avelino Fóscolo 的论文已获 ASEH 2027（Richmond）接收。"
   },
   "press": {
     "title": "阅读、介绍，\n与分享。",
@@ -459,8 +459,8 @@
     "factsTitle": "快速信息",
     "facts": [
       [
-        "已出版作品",
-        "Notes on Care, Risk & Knowledge · Maria Carolina Fóscolo Gomes · 2026。"
+        "出版目录",
+        "三部作品：Notas sobre cuidado, risco e conhecimento（葡萄牙语扩充版，174页）；Notes on Care, Risk & Knowledge（英文初版，64页；在巴西印制的54册均已赠出）；以及仍在筹备中的 Todos ou nenhum? 第一卷。"
       ],
       [
         "巴西纸质版",
@@ -725,7 +725,7 @@
     "sectionTitle": "葡萄牙语第二版",
     "title": "Notas sobre cuidado, risco e conhecimento",
     "subtitle": "来自巴西的历史随笔、研究、诗歌与影像",
-    "summary": "巴西修订增补版，葡萄牙语。历史随笔、研究、诗歌与影像呈现巴西健康知识的生产、机构生活，以及在危机之后仍持续存在的照护形式。",
+    "summary": "这是一部以葡萄牙语独立编订、修订并扩充的作品，不是英文初版的简单翻译。历史随笔、研究、诗歌与影像共同呈现巴西健康知识的生产、机构生活，以及危机之后仍持续存在的照护形式。",
     "status": "2026年12月8日出版",
     "formatLabel": "装帧",
     "format": "精装",
