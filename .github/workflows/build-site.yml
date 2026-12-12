@@ -11,6 +11,8 @@ on:
       - "assets/site.js"
       - "tests/**"
       - ".github/workflows/build-site.yml"
+  schedule:
+    - cron: "0 15 * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,7 +34,7 @@ jobs:
       - name: Validate site
         run: python3 tests/check_site.py
 
-      - name: Commit generated pages
+      - name: Commit generated pages and trigger Cloudflare deploy
         shell: bash
         run: |
           if git diff --quiet; then
@@ -43,4 +45,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git commit -m "Build generated site [skip ci]"
+          git push
+          git commit --allow-empty -m "Deploy generated editorial pages"
           git push
