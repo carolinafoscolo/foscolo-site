@@ -38,7 +38,9 @@ def main():
   if d.h1!=1:errors.append(f'{p}: {d.h1} h1 elements')
   if not d.lang:errors.append(f'{p}: missing language')
   if p.name!='404.html' and len(d.canonical)!=1:errors.append(f'{p}: canonical missing/duplicated')
-  if p.name!='404.html' and len(d.alternates)!=6:errors.append(f'{p}: missing language alternates')
+  local_editorial=p.parent.name=='pt' and p.stem in {build.ROUTES['pt'][key] for key in build.BLOG_POST_KEYS}
+  expected_alternates=1 if local_editorial else 6
+  if p.name!='404.html' and len(d.alternates)!=expected_alternates:errors.append(f'{p}: missing language alternates')
   if p.name!='404.html' and len(d.feeds)!=1:errors.append(f'{p}: RSS alternate missing/duplicated')
   for a in d.images:
    if not a.get('alt'):errors.append(f'{p}: image lacks alternative text')
@@ -54,6 +56,7 @@ def main():
  for lang,data in build.DATA.items():
   if fields(data)!=fields(build.DATA['pt']):errors.append(f'{lang}: translation schema differs')
   for key in build.ROUTES[lang]:
+   if key in build.BLOG_POST_KEYS and lang!='pt':continue
    route_file=ROOT/build.path(lang,key).lstrip('/')
    if not route_file.is_file():errors.append(f'{lang}: missing {key}')
   for key in build.DISCOVERY_MAP:
