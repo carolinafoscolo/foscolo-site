@@ -56,7 +56,7 @@ def main():
  for lang,data in build.DATA.items():
   if fields(data)!=fields(build.DATA['pt']):errors.append(f'{lang}: translation schema differs')
   for key in build.ROUTES[lang]:
-   if key in build.BLOG_POST_KEYS and lang!='pt':continue
+   if key in build.BLOG_POST_KEYS and (lang!='pt' or build.blog_post(data,key) is None):continue
    route_file=ROOT/build.path(lang,key).lstrip('/')
    if not route_file.is_file():errors.append(f'{lang}: missing {key}')
   for key in build.DISCOVERY_MAP:
@@ -107,7 +107,7 @@ def main():
   else:
    try: index=json.loads(index_file.read_text())
    except Exception: errors.append(f'{lang}: invalid search index');index=[]
-   expected=len(build.ROUTES[lang])-2
+   expected=len(build.ROUTES[lang])-2-sum(1 for key in build.BLOG_POST_KEYS if key in build.ROUTES[lang] and build.blog_post(data,key) is None)
    if len(index)!=expected:errors.append(f'{lang}: search index has {len(index)} docs; expected {expected}')
    serialized=json.dumps(index,ensure_ascii=False)
    if 'Uma folha sozinha quase não oferece resistência.' in serialized:errors.append(f'{lang}: unpublished Todos excerpt leaked into search')
