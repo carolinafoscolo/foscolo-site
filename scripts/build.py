@@ -2,12 +2,24 @@
 """Build the five-language static site. Python 3, standard library only."""
 from pathlib import Path
 from html import escape, unescape
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import json
 import re
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.foscolo.com.br'
+BUILD_DATE = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
+BUILD_YEAR = int(BUILD_DATE[:4])
+MONTH_NUM = int(BUILD_DATE[5:7])
+MONTHS = {
+ 'pt':['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],
+ 'en':['January','February','March','April','May','June','July','August','September','October','November','December'],
+ 'es':['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+ 'fr':['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
+ 'zh':['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月']
+}
 EMAIL = 'contato@foscolo.com.br'
 AMAZON_EN_PAPERBACK = 'https://www.amazon.com/dp/6502080553'
 AMAZON_BR_SEARCH = 'https://www.amazon.com.br/s?k=Notas+sobre+cuidado%2C+risco+e+conhecimento+Maria+Carolina+F%C3%B3scolo+Gomes'
@@ -20,6 +32,7 @@ ROUTES = {
  'pt': {
   'home':'index','catalog':'publicacoes','journal':'caderno','repertoire':'repertorio','about':'sobre','author':'autora','contact':'contato','projects':'projetos','manifesto':'manifesto','press':'imprensa',
   'notes':'notes-on-care','todos':'todos-ou-nenhum','essay':'caderno-01','article':'por-dentro-da-edicao','research':'pesquisa',
+  'edition_editorial':'edicao-ampliada-em-portugues','research_editorial':'pesquisa-memoria-e-saude','plague_editorial':'noticias-de-peste-londres-1593','form_editorial':'quando-a-pesquisa-vira-livro',
   'circulation':'publicar-nao-encerra','place':'de-que-lugar-esta-mesa-olha-o-mundo','space':'o-vazio-tambem-e-uma-decisao-editorial','repertoire2':'repertorio-02-missa-do-galo','search':'arquivo','now':'agora','topics':'temas'
  },
  'en': {
@@ -48,6 +61,19 @@ NAV_INDEX = {k:i for i,k in enumerate(NAV_KEYS)}
 DATA = {lang:json.loads((ROOT/'content'/f'{lang}.json').read_text()) for lang in ROUTES}
 LEGACY = json.loads((ROOT/'content/legacy.json').read_text())
 ARTICLE_DATA = {'circulation':'circulationArticle','place':'placeArticle','space':'spaceArticle','repertoire2':'repertoireArticle'}
+BLOG_POST_KEYS = {'edition_editorial','research_editorial','plague_editorial','form_editorial'}
+
+def published_posts(d):
+ return [post for post in d.get('blogPosts',[]) if post.get('publishDate','9999-12-31') <= BUILD_DATE]
+def blog_post(d,key):
+ return next((post for post in published_posts(d) if post['key']==key),None)
+def site_update_label(lang):
+ if lang=='zh': return f'网站更新 · {BUILD_YEAR}年{MONTH_NUM}月'
+ prefixes={'pt':'Edição do site','en':'Site updated','es':'Sitio actualizado','fr':'Site mis à jour'}
+ return f'{prefixes[lang]} · {MONTHS[lang][MONTH_NUM-1]} {BUILD_YEAR}' if lang=='en' else f'{prefixes[lang]} · {MONTHS[lang][MONTH_NUM-1]} de {BUILD_YEAR}'
+def journal_entries(d):
+ posts=[{'key':p['key'],'meta':p['meta'],'title':p['title'],'desc':p['desc']} for p in sorted(published_posts(d),key=lambda item:item['publishDate'],reverse=True)]
+ return posts+d['journal']['entries']
 
 def e(value): return escape(str(value), quote=True)
 def path(lang,key): return f'/{lang}/{ROUTES[lang][key]}.html'
@@ -59,6 +85,9 @@ def plain(value):
  return re.sub(r'\\s+',' ',unescape(value)).strip()
 def link(href,label,cls='text-link',external=False):
  return f'<a class="{cls}" href="{e(href)}"'+(' rel="noopener noreferrer"' if external else '')+f'>{e(label)}<span aria-hidden="true"> ↗</span></a>'
+def project_target_link(lang,target,label):
+ route,separator,anchor=target.partition('#')
+ return link(path(lang,route)+('#'+anchor if separator else ''),label)
 def image(name,alt,cls='',eager=False):
  sizes={'notes-brasil.webp':(994,1536),'notas-segunda-edicao.webp':(1009,1575),'todos-forest.webp':(766,1191),'todos-title.webp':(766,1191),'todos-prologue.webp':(766,1191),'notes-international.webp':(600,900)}
  w,h=sizes.get(name,(1000,1000))
@@ -74,16 +103,17 @@ def circulationlist(d):
 def hero(d,title,intro='',eyebrow='',small=False):
  return f'<section class="page-hero wrap {"compact" if small else ""}"><p class="eyebrow">{e(eyebrow or d["ui"]["edition"])}</p><h1>{nl(title)}</h1>'+ (f'<p class="lead">{e(intro)}</p>' if intro else '')+'</section>'
 def bookcards(lang,d):
- u=d['ui'];cards=[];s=d['secondEdition']
- for key,art,title in [('notes','notas-segunda-edicao.webp',s['title']),('todos','todos-forest.webp','Todos ou nenhum?')]:
-  b=d[key]
-  status=s['status'] if key=='notes' else u['forthcoming']
-  subtitle=s['subtitle'] if key=='notes' else b['subtitle']
-  description=s['summary'] if key=='notes' else b['description']
-  cards.append(f'<article class="book-card {key}"><a class="book-art" href="{path(lang,key)}">'+image(art,title)+f'</a><div class="book-copy"><p class="eyebrow">{e(status)}</p><h3><a href="{path(lang,key)}">{e(title)}</a></h3><p class="subtitle">{e(subtitle)}</p><p>{e(description)}</p>'+link(path(lang,key),u['discover'])+'</div></article>')
+ u=d['ui'];cards=[];s=d['secondEdition'];n=d['notes'];t=d['todos']
+ entries=[
+  ('notes','notas-segunda-edicao.webp',s['title'],s['status'],s['subtitle'],s['summary'],'#portuguese-edition'),
+  ('notes','notes-brasil.webp','Notes on Care, Risk & Knowledge',n['brTitle'],n['internationalTitle'],n['brText'],'#english-first-edition'),
+  ('todos','todos-forest.webp','Todos ou nenhum?',u['forthcoming'],t['subtitle'],t['description'],'')]
+ for key,art,title,status,subtitle,description,anchor in entries:
+  href=path(lang,key)+anchor
+  cards.append(f'<article class="book-card {key}"><a class="book-art" href="{href}">'+image(art,title)+f'</a><div class="book-copy"><p class="eyebrow">{e(status)}</p><h3><a href="{href}">{e(title)}</a></h3><p class="subtitle">{e(subtitle)}</p><p>{e(description)}</p>'+link(href,u['discover'])+'</div></article>')
  return '<div class="book-grid">'+''.join(cards)+'</div>'
 def journalcards(lang,d,limit=None):
- entries=d['journal']['entries'][:limit] if limit else d['journal']['entries']
+ all_entries=journal_entries(d);entries=all_entries[:limit] if limit else all_entries
  cards=[]
  for entry in entries:
   key=entry['key'];href=path(lang,key)
@@ -103,7 +133,7 @@ def topicchips(lang,d,limit=None):
 def topiccards(lang,d):
  return '<div class="topic-grid">'+''.join(f'<article class="topic-card"><p class="eyebrow">{e(d["topics"]["nav"])}</p><h2>{e(item["label"])}</h2><p>{e(item["desc"])}</p>'+link(topic_url(lang,d,item),d['ui']['explore'])+'</article>' for item in d['topics']['items'])+'</div>'
 def latestcards(lang,d):
- entries=d['journal']['entries'][:3]
+ entries=journal_entries(d)[:3]
  cards=[]
  for entry in entries:
   cards.append(f'<article class="latest-card"><p class="eyebrow">{e(entry["meta"])}</p><h3><a href="{path(lang,entry["key"])}">{e(entry["title"])}</a></h3><p>{e(entry["desc"])}</p>'+link(path(lang,entry['key']),d['ui']['read'])+'</article>')
@@ -132,8 +162,12 @@ DISCOVERY_MAP = {
  'now':['notes','research','journal'],
  'topics':['search','journal','research']
 }
+for blog_key in BLOG_POST_KEYS:
+ DISCOVERY_MAP[blog_key]=['catalog','journal','research']
 def route_meta(d,key):
  u=d['ui'];nav=d['nav']
+ post=blog_post(d,key)
+ if post:return (post['meta'],post['title'],post['intro'])
  if key=='notes': return (u['published'],d['secondEdition']['title'] if d['lang']=='pt-BR' else 'Notes on Care, Risk & Knowledge',d['secondEdition']['summary'] if d['lang']=='pt-BR' else d['notes']['description'])
  if key=='todos': return (u['forthcoming'],'Todos ou nenhum?',d['todos']['description'])
  if key=='catalog': return (nav[NAV_INDEX['catalog']],d['catalog']['title'].replace('\n',' '),d['catalog']['intro'])
@@ -163,10 +197,11 @@ def discovery(lang,d,current):
   cards.append(f'<article class="discovery-card"><p class="eyebrow">{e(meta)}</p><h3>{e(title)}</h3><p>{e(desc)}</p>'+link(path(lang,target),d['ui']['explore'])+'</article>')
  return '<section class="discovery-band"><div class="wrap section"><div class="discovery-heading"><p class="eyebrow">Fóscolo & Company</p><h2>'+e(d['ui']['continueExploring'])+'</h2></div><div class="discovery-grid">'+''.join(cards)+'</div></div></section>'
 def rss_feed(lang,d):
- items=list(d['journal']['entries'])+[{'key':'repertoire2','meta':d['repertoireFeature']['meta'],'title':d['repertoireFeature']['title'],'desc':d['repertoireFeature']['desc']},{'key':'notes','meta':d['ui']['published'],'title':'Notes on Care, Risk & Knowledge','desc':d['notes']['description']}]
+ items=journal_entries(d)+[{'key':'repertoire2','meta':d['repertoireFeature']['meta'],'title':d['repertoireFeature']['title'],'desc':d['repertoireFeature']['desc']},{'key':'notes','meta':d['ui']['published'],'title':'Notes on Care, Risk & Knowledge','desc':d['notes']['description']}]
  feed_title=d['journal']['title']+' & '+d['repertoire']['title']
  xml=['<?xml version="1.0" encoding="UTF-8"?>','<rss version="2.0"><channel>',f'<title>{e(feed_title)}</title>',f'<link>{ORIGIN+path(lang,"journal")}</link>',f'<description>{e(d["journal"]["intro"])}</description>',f'<language>{e(d["lang"])}</language>']
  for item in items:
+  if item['key'] in BLOG_POST_KEYS and item['key'] not in ROUTES[lang]: continue
   url=ORIGIN+path(lang,item['key'])
   xml.extend(['<item>',f'<title>{e(item["title"])}</title>',f'<link>{url}</link>',f'<guid isPermaLink="true">{url}</guid>',f'<description>{e(item["desc"])}</description>',f'<category>{e(item["meta"])}</category>','</item>'])
  for meta,title,desc in d['research']['circulation']:
@@ -196,7 +231,7 @@ def content(lang,key,d):
   available='<section class="wrap section catalog-available top-line"><div class="catalog-feature-grid"><a class="catalog-feature-art" href="'+path(lang,'notes')+'#portuguese-edition">'+image('notas-segunda-edicao.webp',s['title'])+'</a><div class="catalog-feature-copy"><p class="eyebrow">'+e(c['availableLabel'])+'</p><h2>'+e(c['featureTitle'])+'</h2><h3>'+e(s['title'])+'</h3><p class="lead">'+e(c['featureText'])+'</p><p class="caption">'+e(s['format'])+' · '+e(s['pages'])+' · '+e(s['price'])+'</p><div class="actions">'+link(path(lang,'notes')+'#portuguese-edition',s['detailsCta'],'button dark')+link('mailto:'+EMAIL,s['orderCta'])+link(AMAZON_BR_SEARCH,s['ebookBrazilCta'],external=True)+'</div></div></div></section>'
   next_book='<section class="paper-deep"><div class="wrap section catalog-next"><div><p class="eyebrow">'+e(c['nextLabel'])+'</p><h2>'+e(c['nextTitle'])+'</h2><p class="lead">'+e(c['nextText'])+'</p><div class="actions">'+link(path(lang,'todos'),u['discover'],'button dark')+link(path(lang,'article'),u['read'])+'</div></div><a class="catalog-next-art" href="'+path(lang,'todos')+'">'+image('todos-forest.webp','Todos ou nenhum?')+'</a></div></section>'
   connection='<section class="wrap section split top-line"><h2>'+e(c['connectTitle'])+'</h2><p class="lead">'+e(c['connectText'])+'</p></section>'
-  return hero(d,c['title'],c['intro'],d['nav'][1])+available+next_book+connection+'<section class="wrap section">'+section_head('04',c['linesTitle'])+tiles(c['lines'])+'</section>'
+  return hero(d,c['title'],c['intro'],d['nav'][1])+available+'<section class="wrap section">'+section_head('02',h['catalogTitle'],h['catalogIntro'])+bookcards(lang,d)+'</section>'+next_book+connection+'<section class="wrap section">'+section_head('04',c['linesTitle'])+tiles(c['lines'])+'</section>'
  if key=='notes':
   body=f'<section class="wrap book-hero"><div class="book-hero-image notes">'+image('notas-segunda-edicao.webp',s['title'],'',True)+f'<p class="caption">{e(s["format"])} · {e(s["pages"])}</p></div><div><p class="eyebrow">{e(s["status"])}</p><h1>{e(s["title"])}</h1><p class="book-subtitle">{e(s["subtitle"])}</p><p class="byline">Maria Carolina Fóscolo Gomes</p><p class="lead">{e(s["summary"])}</p><div class="actions">'+link('#portuguese-edition',s['detailsCta'],'button dark')+link('mailto:'+EMAIL,s['orderCta'])+link(AMAZON_BR_SEARCH,s['ebookBrazilCta'],external=True)+'</div></div></section>'
   body+=f'<section class="paper-deep" id="portuguese-edition"><div class="wrap section">'+section_head('01',s['sectionTitle'],s['summary'])+f'<div class="edition-grid"><article class="edition-card"><p class="eyebrow">{e(s["status"])}</p><h3>{e(s["title"])}</h3><p>{e(s["subtitle"])}</p><dl class="facts">'+''.join(f'<div><dt>{e(label)}</dt><dd>{e(value)}</dd></div>' for label,value in [(s['formatLabel'],s['format']),(s['pagesLabel'],s['pages']),(s['isbnLabel'],s['isbn']),(s['priceLabel'],s['price'])])+'</dl><p>'+e(s['orderTerms'])+'</p><p class="caption">'+e(s['ebookText'])+'</p><div class="actions">'+link('mailto:'+EMAIL,s['orderCta'],'button dark')+link(AMAZON_BR_SEARCH,s['ebookBrazilCta'],external=True)+link(AMAZON_US_SEARCH,s['ebookInternationalCta'],external=True)+link(INSTAGRAM,s['instagramCta'],external=True)+'</div></article></div></div></section>'
@@ -205,7 +240,7 @@ def content(lang,key,d):
   body+='<section class="wrap section notes-reader">'+section_head('03',n['readerTitle'])+tiles(n['readerItems'])+'</section>'
   body+='<section class="paper-deep" id="editions"><div class="wrap section">'+section_head('04',u['formats'])+f'<div class="edition-grid"><article class="edition-card"><p class="eyebrow">{e(n["brTitle"])}</p><h3>Notes on Care, Risk & Knowledge</h3><p>{e(n["brText"])}</p><dl class="facts">'
   for a,bv in [(n['languageLabel'],n['languageValue']),(n['pagesLabel'],n['pagesValue']),(n['sizeLabel'],'10 × 15 cm'),(n['publisherLabel'],'Fóscolo & Company Edições')]: body+=f'<div><dt>{e(a)}</dt><dd>{e(bv)}</dd></div>'
-  body+='</dl>'+f'<p class="caption">{e(n["firstEditionNote"])}</p></article><article class="edition-card"><p class="eyebrow">KDP</p><h3>{e(n["internationalTitle"])}</h3><p>{e(n["internationalText"])}</p><ul class="edition-links">'
+  body+='</dl>'+f'<p class="caption">{e(n["firstEditionNote"])}</p></article><article class="edition-card" id="english-first-edition"><p class="eyebrow">KDP</p><h3>{e(n["internationalTitle"])}</h3><p>{e(n["internationalText"])}</p><ul class="edition-links">'
   for label,asin in [('Kindle','B0H7L24BDH'),('Paperback','6502080553'),('Hardcover','6502203957')]: body+='<li>'+link('https://www.amazon.com/dp/'+asin,label,external=True)+'</li>'
   body+=f'</ul><p class="caption">{e(u["availability"])}</p></article></div></div></section>'
   body+=f'<section class="wrap section"><div class="section-head">{section_head("05",n["sampleTitle"],n["sampleText"])}</div><div class="actions">'+link('/assets/press/notes-on-care-sample.pdf',u['download'],'button dark')+'</div></section>'
@@ -238,20 +273,24 @@ def content(lang,key,d):
  if key=='repertoire2':
   a=d['repertoireArticle']
   return hero(d,a['title'],a['intro'],a['meta'],True)+f'<article class="prose wrap"><p class="byline">Fóscolo & Company Edições</p><blockquote lang="pt-BR">{e(a["quote"])}</blockquote><p class="caption quote-source">{e(a["source"])}</p>'+paragraphs(a['paragraphs'])+'<div class="actions">'+link(path(lang,'repertoire'),a['back'],'button dark')+'</div></article>'+discovery(lang,d,key)
+ if key in BLOG_POST_KEYS:
+  post=blog_post(d,key)
+  if post is None: raise ValueError('Scheduled blog post is not public yet')
+  return hero(d,post['title'],post['intro'],post['meta'],True)+f'<article class="prose wrap"><p class="byline">Fóscolo & Company Edições · {e(post["publishDate"])}</p>'+paragraphs(post['paragraphs'])+'<div class="actions">'+link(path(lang,'catalog'),d['nav'][1],'button dark')+link(path(lang,'journal'),d['nav'][2])+'</div></article>'+discovery(lang,d,key)
  if key=='about':
   a=d['about']
   return hero(d,a['title'],a['intro'])+'<section class="wrap section split top-line"><div class="seal-block">'+image('seal.png','Fóscolo & Company Edições')+'</div><div class="lead">'+paragraphs(a['paragraphs'])+'</div></section><section class="paper-deep"><div class="wrap section split"><h2>'+e(a['catalogTitle'])+'</h2><p class="lead">'+e(a['catalogText'])+'</p></div></section><section class="wrap section">'+section_head('02',a['methodTitle'])+tiles(a['methodItems'])+'</section><section class="wrap section split top-line"><h2>'+e(a['placeTitle'])+'</h2><div><p class="lead">'+e(a['placeText'])+'</p>'+link(path(lang,'place'),a['placeCta'],'button dark')+'</div></section><section class="ink-section"><div class="wrap section split"><h2>'+e(a['independenceTitle'])+'</h2><div><p class="lead">'+e(a['independenceText'])+'</p>'+link(path(lang,'research'),d['research']['nav'],'button gold')+'</div></div></section><section class="wrap section">'+tiles(a['values'])+f'</section><section class="paper-deep"><div class="wrap section split"><h2>{e(a["manifestoTitle"])}</h2><div><p>{e(a["manifestoText"])}</p>'+link(path(lang,'manifesto'),d['nav'][8],'button dark')+'</div></div></section>'+discovery(lang,d,key)
  if key=='projects':
   p=d['projects']
-  paths='<div class="project-paths">'+''.join(f'<article class="project-path"><p class="eyebrow">{e(item["status"])}</p><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p>'+link(path(lang,item["target"]),u['discover'])+'</article>' for item in p['paths'])+'</div>'
+  paths='<div class="project-paths">'+''.join(f'<article class="project-path"><p class="eyebrow">{e(item["status"])}</p><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p>'+project_target_link(lang,item['target'],u['discover'])+'</article>' for item in p['paths'])+'</div>'
   return hero(d,p['title'],p['intro'])+'<section class="wrap section">'+section_head('01',p['deskTitle'],p['deskIntro'])+tiles(p['desk'])+f'<p class="status-note project-note">{e(p["publicNote"])}</p></section><section class="paper-deep"><div class="wrap section">'+section_head('02',p['pathsTitle'],p['pathsIntro'])+paths+'</div></section><section class="wrap section split top-line"><h2>'+e(p['boundaryTitle'])+'</h2><div><p class="lead">'+e(p['boundaryText'])+'</p>'+link(path(lang,'journal'),d['nav'][2],'button dark')+'</div></section><section class="wrap section">'+section_head('03',p['title'])+bookcards(lang,d)+'</section><section class="ink-section"><div class="wrap section">'+tiles(p['steps'])+'</div></section>'+discovery(lang,d,key)+f'<section class="contact-band"><div class="wrap split"><h2>{e(p["partnershipTitle"])}</h2><div><p>{e(p["contactText"])}</p>'+link('mailto:'+EMAIL,EMAIL,'button gold')+'</div></div></section>'
  if key=='author':
-  a=d['author'];return hero(d,a['title'],a['intro'])+'<section class="wrap section split top-line"><div class="monogram" aria-hidden="true">MCF<span>Belo Horizonte / Brasil</span></div><div class="prose-inline">'+paragraphs(a['paragraphs'])+link('https://orcid.org/0009-0000-6000-2751',a['orcid'],'button dark',True)+f'</div></section><section class="wrap section">'+section_head('02',a['workTitle'])+tiles(a['workItems'])+f'</section><section class="paper-deep"><div class="wrap section split"><h2>{e(a["circulationTitle"])}</h2><div><p class="lead">{e(a["circulationText"])}</p>'+link(path(lang,'research'),d['research']['nav'],'button dark')+f'</div></div></section><section class="wrap section">'+bookcards(lang,d)+'</section>'+discovery(lang,d,key)
+  a=d['author'];return hero(d,a['title'],a['intro'])+'<section class="wrap section split top-line"><div class="monogram" aria-hidden="true">MCF<span>Belo Horizonte / Brasil</span></div><div class="prose-inline">'+paragraphs(a['paragraphs'])+link('https://orcid.org/0009-0000-6000-2751',a['orcid'],'button dark',True)+f'</div></section><section class="wrap section">'+section_head('02',a['workTitle'])+tiles(a['workItems'])+f'</section><section class="paper-deep"><div class="wrap section split"><h2>{e(a["researchTitle"])}</h2><div><p class="lead">{e(a["researchText"])}</p>'+link(path(lang,'research'),d['research']['nav'],'button dark')+f'</div></div></section><section class="wrap section split top-line"><h2>{e(a["circulationTitle"])}</h2><div><p class="lead">{e(a["circulationText"])}</p></div></section><section class="wrap section">'+bookcards(lang,d)+'</section>'+discovery(lang,d,key)
  if key=='press':
   p=d['press']
-  ptcard=f'<article class="edition-card"><p class="eyebrow">{e(s["status"])}</p><h2>{e(s["title"])}</h2>'+image('notas-segunda-edicao.webp',s['title'],'press-cover')+f'<p>{e(s["summary"])}</p><dl class="facts">'+''.join(f'<div><dt>{e(label)}</dt><dd>{e(value)}</dd></div>' for label,value in [(s['formatLabel'],s['format']),(s['pagesLabel'],s['pages']),(s['isbnLabel'],s['isbn']),(s['priceLabel'],s['price'])])+'</dl><p>{e(s["orderTerms"])}</p><div class="stack-links">'+link('mailto:'+EMAIL,s['orderCta'])+link(AMAZON_BR_SEARCH,s['ebookBrazilCta'],external=True)+link(AMAZON_US_SEARCH,s['ebookInternationalCta'],external=True)+link(INSTAGRAM,s['instagramCta'],external=True)+'</div></article>'
+  ptcard=f'<article class="edition-card"><p class="eyebrow">{e(s["status"])}</p><h2>{e(s["title"])}</h2>'+image('notas-segunda-edicao.webp',s['title'],'press-cover')+f'<p>{e(s["summary"])}</p><dl class="facts">'+''.join(f'<div><dt>{e(label)}</dt><dd>{e(value)}</dd></div>' for label,value in [(s['formatLabel'],s['format']),(s['pagesLabel'],s['pages']),(s['isbnLabel'],s['isbn']),(s['priceLabel'],s['price'])])+'</dl>'+f'<p>{e(s["orderTerms"])}</p><div class="stack-links">'+link('mailto:'+EMAIL,s['orderCta'])+link(AMAZON_BR_SEARCH,s['ebookBrazilCta'],external=True)+link(AMAZON_US_SEARCH,s['ebookInternationalCta'],external=True)+link(INSTAGRAM,s['instagramCta'],external=True)+'</div></article>'
   enlinks=''.join('<li>'+link('https://www.amazon.com/dp/'+asin,label,external=True)+'</li>' for label,asin in [('Kindle','B0H7L24BDH'),('Paperback','6502080553'),('Hardcover','6502203957')])
-  encard=f'<article class="edition-card"><p class="eyebrow">{e(n["brTitle"])}</p><h2>Notes on Care, Risk & Knowledge</h2><p>{e(n["brText"])}</p><div class="stack-links">'+link('/assets/press/notes-on-care-sample.pdf',u['download'])+link('/assets/images/notes-brasil.webp',u['cover'])+link(path(lang,'notes')+'#editions',u['formats'])+'</div><ul class="edition-links">'+enlinks+'</ul><p class="caption">{e(u["sampleNote"])}</p></article>'
+  encard=f'<article class="edition-card"><p class="eyebrow">{e(n["brTitle"])}</p><h2>Notes on Care, Risk & Knowledge</h2><p>{e(n["brText"])}</p><div class="stack-links">'+link('/assets/press/notes-on-care-sample.pdf',u['download'])+link('/assets/images/notes-brasil.webp',u['cover'])+link(path(lang,'notes')+'#editions',u['formats'])+'</div><ul class="edition-links">'+enlinks+'</ul>'+f'<p class="caption">{e(u["sampleNote"])}</p></article>'
   todoscard=f'<article class="edition-card"><p class="eyebrow">{e(u["forthcoming"])}</p><h2>Todos ou nenhum?</h2><p>{e(t["description"])}</p><p class="caption">{e(p["unpublishedNote"])}</p>'+link('/assets/images/todos-title.webp',p['todosAsset'])+'</article>'
   edition='<section class="wrap section top-line"><div class="edition-grid">'+ptcard+encard+todoscard+'</div></section>'
   return hero(d,p['title'],p['intro'])+'<section class="wrap section">'+section_head('01',p['factsTitle'])+tiles(p['facts'])+'</section><section class="paper-deep"><div class="wrap section">'+section_head('02',p['anglesTitle'])+tiles(p['angles'])+'</div></section>'+edition+f'<section class="wrap section split"><h2>{e(p["bioTitle"])}</h2><p class="lead">{e(p["bio"])}</p></section><section class="ink-section"><div class="wrap section split"><h2>{e(p["buyTitle"])}</h2><div><p class="lead">{e(p["buyText"])}</p>'+link(AMAZON_EN_PAPERBACK,p['buyCta'],'button gold',True)+f'</div></div></section><section class="wrap section split"><h2>{e(p["reviewTitle"])}</h2><p class="lead">{e(p["reviewText"])}</p></section>'+discovery(lang,d,key)+contactband(lang,d,p['request'])
@@ -266,9 +305,9 @@ def content(lang,key,d):
   current=f'<section class="wrap section now-status"><div class="now-grid"><article class="now-card available"><p class="eyebrow">{e(s["status"])}</p><h2>{e(s["title"])}</h2><p>{e(s["summary"])}</p><p class="caption">{e(s["format"])} · {e(s["pages"])} · {e(s["price"])}</p>'+link(path(lang,'notes')+'#portuguese-edition',s['detailsCta'],'button dark')+link('mailto:'+EMAIL,s['orderCta'])+'</article><article class="now-card available"><p class="eyebrow">{e(n["brTitle"])}</p><h2>Notes on Care, Risk & Knowledge</h2><p>{e(n["description"])}</p>'+link(path(lang,'notes'),a['bookCta'],'button dark')+'</article><article class="now-card editing"><p class="eyebrow">{e(a["editingTitle"])}</p><h2>Todos ou nenhum?</h2><p>{e(t["description"])}</p>'+link(path(lang,'todos'),a['processCta'],'button dark')+'</article></div></section>'
   research_now='<section class="paper-deep"><div class="wrap section">'+section_head('02',a['researchTitle'])+researchcards(d)+'<div class="actions">'+link(path(lang,'research'),a['researchCta'],'button dark')+'</div></div></section>'
   upcoming='<section class="wrap section">'+section_head('03',a['circulationTitle'])+'<div class="circulation-list">'+''.join(f'<article class="circulation-item"><p class="eyebrow">{e(meta)}</p><div><h3>{e(title)}</h3><p>{e(body)}</p></div></article>' for meta,title,body in r['circulation'][-1:])+'</div></section>'
-  entry=j['entries'][0]
+  entry=journal_entries(d)[0]
   latest='<section class="ink-section"><div class="wrap section split"><div><p class="eyebrow">'+e(a['latestTitle'])+f'</p><h2>{e(entry["title"])}</h2></div><div><p class="lead">{e(entry["desc"])}</p>'+link(path(lang,entry['key']),a['journalCta'],'button gold')+'</div></div></section>'
-  return hero(d,a['title'],a['intro'],a['updated'])+current+research_now+upcoming+latest+discovery(lang,d,key)
+  return hero(d,a['title'],a['intro'],site_update_label(lang))+current+research_now+upcoming+latest+discovery(lang,d,key)
  if key=='topics':
   q=d['topics']
   return hero(d,q['title'],q['intro'],q['nav'])+'<section class="wrap section"><p class="lead topic-prompt">'+e(q['prompt'])+'</p>'+topiccards(lang,d)+'</section>'+discovery(lang,d,key)
@@ -288,11 +327,15 @@ def title_for(key,d):
  if key=='now': return d['now']['title']
  if key=='topics': return d['topics']['title']
  if key in ARTICLE_DATA: return d[ARTICLE_DATA[key]]['title']
+ post=blog_post(d,key)
+ if post:return post['title']
  return d['nav'][NAV_INDEX[key]]
 
 def desc_for(key,d):
  if key=='notes' and d['lang']=='pt-BR': return d['secondEdition']['summary']
  if key in ARTICLE_DATA: return d[ARTICLE_DATA[key]]['intro']
+ post=blog_post(d,key)
+ if post:return post['intro']
  if key=='essay': return d['journal']['originalDesc']
  if key=='article': return d['article']['intro']
  if key=='research': return d['research']['intro']
@@ -304,11 +347,11 @@ def desc_for(key,d):
 
 def page(lang,key,body,d,root=False):
  u=d['ui'];nav=d['nav'];canonical=ORIGIN+('/' if root else path(lang,key));title=title_for(key,d);desc=desc_for(key,d)
- active='journal' if key in {'journal','repertoire','essay','article','circulation','place','space','repertoire2'} else ('catalog' if key in {'catalog','notes','todos'} else key)
+ active='journal' if key in {'journal','repertoire','essay','article','circulation','place','space','repertoire2'}|BLOG_POST_KEYS else ('catalog' if key in {'catalog','notes','todos'} else key)
  menu=[('catalog',nav[NAV_INDEX['catalog']]),('journal',nav[NAV_INDEX['journal']]),('research',d['research']['nav']),('about',nav[NAV_INDEX['about']]),('author',nav[NAV_INDEX['author']]),('contact',nav[NAV_INDEX['contact']])]
  navhtml=''.join(f'<a href="{path(lang,k)}"'+(' aria-current="page"' if k==active else '')+f'>{e(label)}</a>' for k,label in menu)
- languages=''.join(f'<a href="{path(l,key)}" lang="{DATA[l]["lang"]}" hreflang="{DATA[l]["lang"]}"'+(' aria-current="true"' if l==lang else '')+f'>{e({"pt":"PT","en":"EN","es":"ES","fr":"FR","zh":"中文"}[l])}</a>' for l in DATA)
- alternates=''.join(f'<link rel="alternate" hreflang="{DATA[l]["lang"]}" href="{ORIGIN+path(l,key)}">' for l in DATA)
+ languages=''.join(f'<a href="{path(l,key)}" lang="{DATA[l]["lang"]}" hreflang="{DATA[l]["lang"]}"'+(' aria-current="true"' if l==lang else '')+f'>{e({"pt":"PT","en":"EN","es":"ES","fr":"FR","zh":"中文"}[l])}</a>' for l in DATA if key in ROUTES[l])
+ alternates=''.join(f'<link rel="alternate" hreflang="{DATA[l]["lang"]}" href="{ORIGIN+path(l,key)}">' for l in DATA if key in ROUTES[l])
  ogimg=ORIGIN+'/assets/images/'+('todos-forest.webp' if key in ['todos','article'] else ('notas-segunda-edicao.webp' if key in ['home','notes','catalog','press'] else 'notes-brasil.webp'))
  schema={'@context':'https://schema.org','@type':'CollectionPage' if key in {'search','now','topics'} else 'WebPage','name':title,'description':desc,'url':canonical,'inLanguage':d['lang'],'publisher':{'@type':'Organization','name':'Fóscolo & Company Edições','url':ORIGIN,'email':EMAIL,'sameAs':[INSTAGRAM]}}
  article_keys={'essay','article','circulation','place','space','repertoire2'}
@@ -331,7 +374,7 @@ def page(lang,key,body,d,root=False):
  return f'''<!doctype html>
 <html lang="{d['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}{' | Fóscolo & Company' if key!='home' else ''}</title><meta name="description" content="{e(desc)}"><meta name="theme-color" content="#F5F2EB"><link rel="icon" href="/favicon.png"><link rel="canonical" href="{canonical}">{alternates}<link rel="alternate" hreflang="x-default" href="{ORIGIN+path('pt',key)}"><link rel="alternate" type="application/rss+xml" title="{e(d['search']['rssLabel'])}" href="/feeds/{lang}.xml"><meta property="og:type" content="website"><meta property="og:site_name" content="Fóscolo & Company Edições"><meta property="og:locale" content="{d['locale']}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{ogimg}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/fonts/fonts.css"><link rel="stylesheet" href="/assets/fonts/chinese.css"><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script><script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('</','<\\/')}</script></head>
 <body><a class="skip-link" href="#main">{e(u['skip'])}</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="{path(lang,'home')}" aria-label="Fóscolo & Company — {e(nav[0])}"><img src="/assets/images/logo.png" width="240" height="85" alt="Fóscolo & Company Edições"></a><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-open="{e(u['open'])}" data-close="{e(u['close'])}" aria-label="{e(u['open'])}" hidden>{e(u['menu'])}<span aria-hidden="true"> +</span></button><nav id="main-nav" class="main-nav" aria-label="{e(u['menu'])}">{navhtml}</nav></div><div class="wrap language-bar"><div class="language-tools"><span>{e(u['edition'])}</span><a class="utility-link" href="{path(lang,'now')}"{(' aria-current="page"' if key=='now' else '')}>{e(d['now']['nav'])}</a><a class="utility-link" href="{path(lang,'topics')}"{(' aria-current="page"' if key=='topics' else '')}>{e(d['topics']['nav'])}</a><a class="archive-link" href="{path(lang,'search')}"{(' aria-current="page"' if key=='search' else '')}>{e(d['search']['nav'])}</a></div><nav aria-label="{e(u['languages'])}">{languages}</nav></div></header>
-<main id="main">{body}</main><footer class="site-footer"><div class="wrap footer-grid"><div><p class="footer-wordmark">FÓSCOLO<br>& COMPANY<span>EDIÇÕES</span></p><p>{nl(d['home']['title'])}</p></div><nav aria-label="{e(u['more'])}">{footerlinks}</nav><div><p class="eyebrow">{e(d['contact']['location'])}</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p>{link(INSTAGRAM,'Instagram','footer-link',True)}</div></div><div class="wrap footer-bottom"><span>© 2026 Fóscolo & Company Edições. {e(u['rights'])}</span><span>{e(u['updated'])}</span></div></footer></body></html>'''
+<main id="main">{body}</main><footer class="site-footer"><div class="wrap footer-grid"><div><p class="footer-wordmark">FÓSCOLO<br>& COMPANY<span>EDIÇÕES</span></p><p>{nl(d['home']['title'])}</p></div><nav aria-label="{e(u['more'])}">{footerlinks}</nav><div><p class="eyebrow">{e(d['contact']['location'])}</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p>{link(INSTAGRAM,'Instagram','footer-link',True)}</div></div><div class="wrap footer-bottom"><span>© 2026{'–'+str(BUILD_YEAR) if BUILD_YEAR>2026 else ''} Fóscolo & Company Edições. {e(u['rights'])}</span><span>{e(site_update_label(lang))}</span></div></footer></body></html>'''
 
 def build():
  outputs=[]
@@ -340,6 +383,7 @@ def build():
  for lang,d in DATA.items():
   docs=[]
   for key,slug in ROUTES[lang].items():
+   if key in BLOG_POST_KEYS and blog_post(d,key) is None: continue
    body=content(lang,key,d)
    dest=ROOT/lang/(slug+'.html');dest.parent.mkdir(exist_ok=True);dest.write_text(page(lang,key,body,d));outputs.append(path(lang,key))
    if key not in {'home','search'}:
@@ -349,7 +393,7 @@ def build():
   (feed_dir/f'{lang}.xml').write_text(rss_feed(lang,d))
  (ROOT/'index.html').write_text(page('pt','home',content('pt','home',DATA['pt']),DATA['pt'],root=True))
  (ROOT/'404.html').write_text('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Página não encontrada | Fóscolo & Company</title><link rel="stylesheet" href="/assets/fonts/chinese.css"><link rel="stylesheet" href="/assets/site.css"></head><body><main class="wrap page-hero"><p class="eyebrow">404</p><h1>Esta página mudou de lugar.</h1><p>Encontre livros, leituras e informações da editora a partir da página inicial.</p><a class="button dark" href="/pt/index.html">Ir para o início</a></main></body></html>')
- sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+p}</loc><lastmod>2026-12-12</lastmod></url>\n' for p in ['/']+outputs)+'</urlset>\n'
+ sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+p}</loc><lastmod>{BUILD_DATE}</lastmod></url>\n' for p in ['/']+outputs)+'</urlset>\n'
  (ROOT/'sitemap.xml').write_text(sitemap)
  (ROOT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n')
  (ROOT/'.nojekyll').touch()
