@@ -55,8 +55,8 @@
     "intro": "Une maison d’édition indépendante à Belo Horizonte, au Brésil. Livres, images et recherches ouvrent de nouveaux chemins vers les lecteurs.",
     "feature": "Un nouveau livre en préparation",
     "featureText": "Treize poèmes et trois chroniques littéraires autour de la matière, du corps, du savoir et de la transformation.",
-    "catalogTitle": "Deux œuvres. Plusieurs entrées.",
-    "catalogIntro": "Recherche, poésie, essai et image : découvrez nos livres et les projets en préparation.",
+    "catalogTitle": "Trois livres. Plusieurs entrées.",
+    "catalogIntro": "Le catalogue réunit l’édition augmentée en portugais, la première édition en anglais et un livre de poésie et de chroniques en préparation.",
     "journalTitle": "Le travail entre les pages",
     "journalIntro": "Choix éditoriaux, notes de lecture et relations entre les images. Suivez la manière dont les livres prennent forme.",
     "aboutTitle": "De Belo Horizonte,\nvers d’autres lectures.",
@@ -206,7 +206,7 @@
   },
   "catalog": {
     "title": "Plus d’une manière\nd’entrer dans un livre.",
-    "intro": "Recherche, littérature et image. Chaque œuvre dispose d’une présentation, de documents de lecture et d’un statut de publication.",
+    "intro": "Trois livres, trois parcours éditoriaux : l’édition augmentée en portugais, la première édition en anglais et Todos ou nenhum? — Livre I, en préparation.",
     "linesTitle": "Des lignes qui se croisent",
     "lines": [
       [
@@ -224,7 +224,7 @@
     ],
     "availableLabel": "Disponible maintenant",
     "featureTitle": "Découvrez la deuxième édition en portugais.",
-    "featureText": "Notas sobre cuidado, risco e conhecimento paraît dans une édition révisée et augmentée. Le volume relié de 174 pages peut être commandé directement auprès de la maison d’édition.",
+    "featureText": "Il ne s’agit pas seulement d’une traduction : l’édition portugaise a été révisée et augmentée comme un livre à part entière. Elle réunit essais historiques, recherche, poèmes et images dans un volume relié de 174 pages.",
     "sampleCta": "Ouvrir l’extrait",
     "nextLabel": "En préparation",
     "nextTitle": "Le prochain livre prend déjà forme.",
@@ -424,11 +424,11 @@
     "intro": "Autrice, éditrice et étudiante en histoire à l’Université fédérale du Minas Gerais. Elle vit et travaille à Belo Horizonte, au Brésil.",
     "paragraphs": [
       "Ses recherches rapprochent histoire de la santé, institutions, mémoire et histoire orale. De décembre 2022 à novembre 2025, elle a mené une recherche de premier cycle financée par le CNPq/UFMG sur l’histoire institutionnelle de l’Hospital Eduardo de Menezes (FHEMIG) et les réponses aux crises sanitaires.",
-      "Fondatrice de Fóscolo & Company Edições, elle est l’autrice de Notes on Care, Risk & Knowledge. Dans Todos ou nenhum? — Livre I, poésie et chronique rapprochent matière, corps et savoir.",
+      "Elle a fondé Fóscolo & Company Edições et publié trois livres : l’édition augmentée en portugais de Notas sobre cuidado, risco e conhecimento ; sa première édition en anglais, Notes on Care, Risk & Knowledge ; et Todos ou nenhum? — Livre I, en préparation. Les deux éditions de Notes sont des œuvres distinctes, avec leurs propres textes, langues et parcours éditoriaux.",
       "Son travail comprend également la formation à l’enseignement, la médiation culturelle et la communication publique de la recherche. En 2026, elle a effectué un stage d’éducation et de médiation culturelle à la Casa do Baile, équipement de la Fondation municipale de la culture de Belo Horizonte."
     ],
     "researchTitle": "Recherche en cours",
-    "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 étudie l’histoire de la classification, de la documentation et de la circulation du savoir scientifique.",
+    "researchText": "“I Have Sent You the Bill”: Who Could Act on Plague News in London, 1593? est un projet en cours sur les lettres, la circulation des nouvelles de peste et les actions possibles pour leurs destinataires dans le Londres de 1593.",
     "orcid": "Consulter ORCID",
     "workTitle": "Axes de travail",
     "workItems": [
@@ -446,7 +446,7 @@
       ]
     ],
     "circulationTitle": "Recherche en circulation",
-    "circulationText": "Les présentations et projets récents passent par l’UCL Institute of the Americas, la SHOT et l’ASEH, reliant santé, science, environnement et histoire publique."
+    "circulationText": "En 2026, elle a présenté ses recherches à l’UCL Institute of the Americas et à la SHOT, dans trois panels de la SHOT. Une communication sur Avelino Fóscolo a été acceptée pour l’ASEH 2027 à Richmond."
   },
   "press": {
     "title": "Pour lire, présenter\net partager.",
@@ -459,8 +459,8 @@
     "factsTitle": "Fiche rapide",
     "facts": [
       [
-        "Ouvrage disponible",
-        "Notes on Care, Risk & Knowledge · Maria Carolina Fóscolo Gomes · 2026."
+        "Catalogue",
+        "Trois livres : Notas sobre cuidado, risco e conhecimento (édition augmentée en portugais, 174 pages) ; Notes on Care, Risk & Knowledge (première édition en anglais, 64 pages ; les 54 exemplaires imprimés au Brésil ont tous été distribués) ; et Todos ou nenhum? — Livre I, en préparation."
       ],
       [
         "Édition imprimée brésilienne",
@@ -725,7 +725,7 @@
     "sectionTitle": "La deuxième édition en portugais",
     "title": "Notas sobre cuidado, risco e conhecimento",
     "subtitle": "Essais historiques, recherche, poèmes et images du Brésil",
-    "summary": "Deuxième édition brésilienne, révisée et augmentée, en portugais. Essais historiques, recherche, poèmes et images suivent la production des savoirs en santé au Brésil, la vie des institutions et les formes de soin qui persistent au-delà des crises.",
+    "summary": "Une œuvre autonome, révisée et augmentée en portugais — et non une simple traduction de l’édition inaugurale en anglais. Essais historiques, recherche, poèmes et images rapprochent la production des savoirs en santé au Brésil, la vie des institutions et les formes de soin qui persistent après les crises.",
     "status": "Parue le 8 décembre 2026",
     "formatLabel": "Format",
     "format": "Relié",
