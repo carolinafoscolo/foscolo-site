@@ -66,8 +66,8 @@
     "saleIntro": "La edición revisada y ampliada reúne ensayos históricos, investigación, poemas e imágenes en un libro de tapa dura con 174 páginas.",
     "researchTitle": "La investigación continúa fuera de los libros.",
     "researchIntro": "Archivos, salud pública, ciencia, territorio e historia pública alimentan el catálogo. El sitio muestra preguntas y trayectorias sin publicar manuscritos todavía inéditos.",
-    "latestTitle": "Novedades & próximos movimientos",
-    "latestIntro": "Lo que acaba de entrar en el archivo y lo que está a punto de circular.",
+    "latestTitle": "Ensayos y archivo del Cuaderno",
+    "latestIntro": "Lecturas y registros del Cuaderno, organizados por fecha de publicación.",
     "latestCta": "Ver qué está ocurriendo ahora",
     "topicsTitle": "Entre por un tema",
     "topicsIntro": "El archivo también puede recorrerse por preguntas y asuntos recurrentes, no solamente por el tipo de página.",
@@ -423,9 +423,9 @@
     "title": "Maria Carolina\nFóscolo",
     "intro": "Autora, editora y estudiante de Historia en la Universidad Federal de Minas Gerais. Vive y trabaja en Belo Horizonte, Brasil.",
     "paragraphs": [
-      "Su investigación reúne historia de la salud, estudios organizacionales, memoria e historia oral. Entre 2023 y 2026 realizó investigación de grado en FACE/UFMG sobre el Hospital Eduardo de Menezes y las respuestas institucionales a crisis sanitarias.",
+      "Su investigación reúne historia de la salud, instituciones, memoria e historia oral. Entre diciembre de 2022 y noviembre de 2025, desarrolló una beca de iniciación científica CNPq/UFMG sobre la historia institucional del Hospital Eduardo de Menezes (FHEMIG) y las respuestas a crisis sanitarias.",
       "Fundó Fóscolo & Company Edições y es autora de Notes on Care, Risk & Knowledge. En Todos ou nenhum? — Libro I, la poesía y la crónica acercan materia, cuerpo y conocimiento.",
-      "Su trabajo también incluye formación docente, mediación cultural y comunicación pública de la investigación."
+      "Su trabajo también incluye formación docente, mediación cultural y comunicación pública de la investigación. En 2026 realizó una práctica de educación y mediación cultural en Casa do Baile, espacio de la Fundación Municipal de Cultura de Belo Horizonte."
     ],
     "researchTitle": "Investigación en curso",
     "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 investiga históricamente la clasificación, la documentación y la circulación del conocimiento científico.",
@@ -452,7 +452,7 @@
     "title": "Para leer, presentar\ny compartir.",
     "intro": "Información editorial, cubiertas y muestras para reseñas, entrevistas, programación cultural y librerías.",
     "bioTitle": "Biografía breve",
-    "bio": "Maria Carolina Fóscolo es autora, editora y estudiante de Historia en la UFMG. Investiga salud, instituciones, memoria y conocimiento. Fundó Fóscolo & Company Edições, en Belo Horizonte, y es autora de Notes on Care, Risk & Knowledge y del libro en preparación Todos ou nenhum? — Libro I: A matéria aprende a respirar.",
+    "bio": "Maria Carolina Fóscolo es autora, editora y estudiante de Historia en la UFMG. Entre 2022 y 2025 desarrolló una investigación de iniciación científica CNPq/UFMG sobre la historia institucional del Hospital Eduardo de Menezes (FHEMIG) y las respuestas a crisis sanitarias. Fundó Fóscolo & Company Edições, en Belo Horizonte, y es autora de Notes on Care, Risk & Knowledge; Todos ou nenhum? — Libro I: A matéria aprende a respirar está en preparación.",
     "request": "Para entrevistas, ejemplares de reseña, imágenes en alta resolución o información sobre lanzamientos, escribe a la editorial.",
     "todosNote": "Libro en preparación. La imagen es la portada interior de la prueba editorial, no la cubierta final.",
     "todosAsset": "Ver portada interior de la prueba",
@@ -464,7 +464,7 @@
       ],
       [
         "Edición impresa brasileña",
-        "Libro en inglés · 64 páginas · 10 × 15 cm · impresión a color."
+        "La primera edición, en inglés, tiene 64 páginas; los 54 ejemplares impresos en Brasil ya fueron distribuidos. La segunda edición brasileña, revisada y ampliada en portugués, tiene 174 páginas y se publicó en tapa dura en diciembre de 2026."
       ],
       [
         "Editorial",
@@ -483,7 +483,7 @@
       ],
       [
         "Una edición desde Brasil",
-        "La obra está escrita en inglés a partir de investigaciones, paisajes y problemas brasileños y busca lectores más allá de una única comunidad académica."
+        "La primera edición se publicó en inglés. La segunda edición brasileña, revisada y ampliada, salió en portugués en diciembre de 2026; cada edición tiene su propio recorrido editorial."
       ]
     ],
     "reviewTitle": "Reseñas, entrevistas y programación",
@@ -567,7 +567,7 @@
       [
         "22–25 oct. 2026 · SHOT · Johns Hopkins",
         "The Environments of Technology",
-        "Sesión aceptada, coorganizada y comentada por Maria Carolina Fóscolo, sobre infraestructura, materialidad, evidencia y expertise."
+        "Sesión celebrada en octubre de 2026, coorganizada y comentada por Maria Carolina Fóscolo, sobre infraestructura, materialidad, evidencia y expertise."
       ],
       [
         "31 mar.–3 abr. 2027 · ASEH · Richmond",
@@ -736,7 +736,7 @@
     "priceLabel": "Precio de la edición física",
     "price": "R$ 78,90",
     "orderTerms": "Pedidos directos por correo electrónico o Instagram. La reserva se confirma con una señal del 50% (R$ 39,45).",
-    "ebookText": "El e-book está disponible en las tiendas Kindle de Amazon. El precio puede variar según la tienda.",
+    "ebookText": "El e-book en portugués está disponible en las tiendas Kindle de Amazon Brasil y Amazon.com. El precio puede variar según la tienda.",
     "detailsCta": "Conocer la edición en portugués",
     "orderCta": "Pedir la edición física por correo",
     "ebookBrazilCta": "Encontrar el e-book en Amazon Brasil",

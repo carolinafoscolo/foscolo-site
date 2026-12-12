@@ -66,8 +66,8 @@
     "saleIntro": "L’édition révisée et augmentée réunit essais historiques, recherche, poèmes et images dans un volume relié de 174 pages.",
     "researchTitle": "La recherche continue au-delà des livres.",
     "researchIntro": "Archives, santé publique, science, territoire et histoire publique nourrissent le catalogue. Le site montre les questions et les circulations sans publier les manuscrits encore inédits.",
-    "latestTitle": "Nouveautés & prochains mouvements",
-    "latestIntro": "Ce qui vient d’entrer dans les archives et ce qui est sur le point de circuler.",
+    "latestTitle": "Essais et archives du Carnet",
+    "latestIntro": "Lectures et archives du Carnet, classées par date de publication.",
     "latestCta": "Voir ce qui se passe maintenant",
     "topicsTitle": "Entrez par un thème",
     "topicsIntro": "Les archives peuvent aussi être traversées par des questions et des sujets récurrents, pas seulement par type de page.",
@@ -423,9 +423,9 @@
     "title": "Maria Carolina\nFóscolo",
     "intro": "Autrice, éditrice et étudiante en histoire à l’Université fédérale du Minas Gerais. Elle vit et travaille à Belo Horizonte, au Brésil.",
     "paragraphs": [
-      "Ses recherches rapprochent histoire de la santé, études organisationnelles, mémoire et histoire orale. De 2023 à 2026, elle a mené une recherche de premier cycle à la FACE/UFMG sur l’Hospital Eduardo de Menezes et les réponses institutionnelles aux crises sanitaires.",
+      "Ses recherches rapprochent histoire de la santé, institutions, mémoire et histoire orale. De décembre 2022 à novembre 2025, elle a mené une recherche de premier cycle financée par le CNPq/UFMG sur l’histoire institutionnelle de l’Hospital Eduardo de Menezes (FHEMIG) et les réponses aux crises sanitaires.",
       "Fondatrice de Fóscolo & Company Edições, elle est l’autrice de Notes on Care, Risk & Knowledge. Dans Todos ou nenhum? — Livre I, poésie et chronique rapprochent matière, corps et savoir.",
-      "Son travail comprend également la formation à l’enseignement, la médiation culturelle et la communication publique de la recherche."
+      "Son travail comprend également la formation à l’enseignement, la médiation culturelle et la communication publique de la recherche. En 2026, elle a effectué un stage d’éducation et de médiation culturelle à la Casa do Baile, équipement de la Fondation municipale de la culture de Belo Horizonte."
     ],
     "researchTitle": "Recherche en cours",
     "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 étudie l’histoire de la classification, de la documentation et de la circulation du savoir scientifique.",
@@ -452,7 +452,7 @@
     "title": "Pour lire, présenter\net partager.",
     "intro": "Informations éditoriales, couvertures et extraits pour critiques, entretiens, programmation culturelle et librairies.",
     "bioTitle": "Biographie courte",
-    "bio": "Maria Carolina Fóscolo est autrice, éditrice et étudiante en histoire à l’UFMG. Elle étudie santé, institutions, mémoire et savoir. Elle a fondé Fóscolo & Company Edições à Belo Horizonte et a écrit Notes on Care, Risk & Knowledge ainsi que Todos ou nenhum? — Livre I: A matéria aprende a respirar, en préparation.",
+    "bio": "Maria Carolina Fóscolo est autrice, éditrice et étudiante en histoire à l’UFMG. De 2022 à 2025, elle a mené une recherche de premier cycle financée par le CNPq/UFMG sur l’histoire institutionnelle de l’Hospital Eduardo de Menezes (FHEMIG) et les réponses aux crises sanitaires. Elle a fondé Fóscolo & Company Edições à Belo Horizonte et a écrit Notes on Care, Risk & Knowledge ; Todos ou nenhum? — Livre I: A matéria aprende a respirar est en préparation.",
     "request": "Pour des entretiens, exemplaires de presse, images haute résolution ou informations de parution, écrivez à la maison.",
     "todosNote": "Livre en préparation. L’image disponible est la page de titre de l’épreuve, et non une couverture définitive.",
     "todosAsset": "Voir la page de titre de l’épreuve",
@@ -464,7 +464,7 @@
       ],
       [
         "Édition imprimée brésilienne",
-        "Livre en anglais · 64 pages · 10 × 15 cm · impression couleur."
+        "La première édition, en anglais, compte 64 pages ; les 54 exemplaires imprimés au Brésil ont tous été distribués. La deuxième édition brésilienne, révisée et augmentée en portugais, compte 174 pages et a paru en édition reliée en décembre 2026."
       ],
       [
         "Maison d’édition",
@@ -483,7 +483,7 @@
       ],
       [
         "Une édition depuis le Brésil",
-        "L’ouvrage est écrit en anglais à partir de recherches, paysages et problèmes brésiliens et cherche des lecteurs au-delà d’une seule communauté académique."
+        "La première édition a été publiée en anglais. La deuxième édition brésilienne, révisée et augmentée, a paru en portugais en décembre 2026 ; chaque édition suit son propre parcours éditorial."
       ]
     ],
     "reviewTitle": "Recensions, entretiens et programmation",
@@ -567,7 +567,7 @@
       [
         "22–25 oct. 2026 · SHOT · Johns Hopkins",
         "The Environments of Technology",
-        "Session acceptée, coorganisée et commentée par Maria Carolina Fóscolo sur les infrastructures, la matérialité, la preuve et l’expertise."
+        "Session tenue en octobre 2026, coorganisée et commentée par Maria Carolina Fóscolo, sur les infrastructures, la matérialité, la preuve et l’expertise."
       ],
       [
         "31 mars–3 avr. 2027 · ASEH · Richmond",
@@ -736,7 +736,7 @@
     "priceLabel": "Prix de l’édition imprimée",
     "price": "R$ 78,90",
     "orderTerms": "Commandes directes par courriel ou Instagram. Un acompte de 50 % (R$ 39,45) réserve un exemplaire.",
-    "ebookText": "L’e-book est disponible dans les boutiques Kindle d’Amazon. Le prix peut varier selon la boutique.",
+    "ebookText": "L’e-book portugais est disponible dans les boutiques Kindle d’Amazon Brésil et Amazon.com. Le prix peut varier selon la boutique.",
     "detailsCta": "Découvrir l’édition en portugais",
     "orderCta": "Commander l’édition reliée par courriel",
     "ebookBrazilCta": "Trouver l’e-book sur Amazon Brésil",

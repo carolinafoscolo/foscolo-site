@@ -66,8 +66,8 @@
     "saleIntro": "A revised and expanded edition brings historical essays, research, poems and images together in a 174-page hardcover.",
     "researchTitle": "The research continues beyond the books.",
     "researchIntro": "Archives, public health, science, place and public history feed the catalogue. The site shows questions and routes of circulation without publishing manuscripts that are still unpublished.",
-    "latestTitle": "Latest & next movements",
-    "latestIntro": "What has just entered the archive and what is about to circulate.",
+    "latestTitle": "Journal essays and archive",
+    "latestIntro": "Readings and records from the Journal, organised by publication date.",
     "latestCta": "See what is happening now",
     "topicsTitle": "Enter through a theme",
     "topicsIntro": "The archive can also be crossed through recurring questions and subjects, not only by page type.",
@@ -423,9 +423,9 @@
     "title": "Maria Carolina\nFóscolo",
     "intro": "Author, editor and undergraduate History student at the Federal University of Minas Gerais. Based in Belo Horizonte, Brazil.",
     "paragraphs": [
-      "Her research brings together the history of health, organisational studies, memory and oral history. From 2023 to 2026, she undertook undergraduate research at FACE/UFMG on Hospital Eduardo de Menezes and institutional responses to health crises.",
+      "Her research brings together the history of health, institutions, memory and oral history. From December 2022 to November 2025, she held a CNPq/UFMG undergraduate research fellowship on the institutional history of Hospital Eduardo de Menezes (FHEMIG) and responses to health crises.",
       "She founded Fóscolo & Company Edições and wrote Notes on Care, Risk & Knowledge. In Todos ou nenhum? — Book I, poetry and literary chronicles bring matter, bodies and knowledge into conversation.",
-      "Her work also includes teacher training, cultural mediation and public communication of research."
+      "Her work also includes teacher training, cultural mediation and public communication of research. In 2026, she completed a cultural education and mediation internship at Casa do Baile, part of Belo Horizonte’s Municipal Culture Foundation."
     ],
     "researchTitle": "Research in progress",
     "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 examines the history of classification, documentation and the circulation of scientific knowledge.",
@@ -452,7 +452,7 @@
     "title": "To read, introduce\nand share.",
     "intro": "Editorial information, covers and samples for reviews, interviews, cultural programmes and bookshops.",
     "bioTitle": "Short biography",
-    "bio": "Maria Carolina Fóscolo is an author, editor and undergraduate History student at UFMG. She studies health, institutions, memory and knowledge. She founded Fóscolo & Company Edições in Belo Horizonte and is the author of Notes on Care, Risk & Knowledge and the forthcoming Todos ou nenhum? — Book I: A matéria aprende a respirar.",
+    "bio": "Maria Carolina Fóscolo is an author, editor and undergraduate History student at UFMG. From 2022 to 2025, she held a CNPq/UFMG research fellowship on the institutional history of Hospital Eduardo de Menezes (FHEMIG) and responses to health crises. She founded Fóscolo & Company Edições in Belo Horizonte and wrote Notes on Care, Risk & Knowledge; Todos ou nenhum? — Book I: A matéria aprende a respirar is in preparation.",
     "request": "For interviews, review copies, high-resolution images or release information, contact the publisher.",
     "todosNote": "In preparation. The available image is the proof’s title page, not a final cover.",
     "todosAsset": "View proof title page",
@@ -464,7 +464,7 @@
       ],
       [
         "Brazilian print edition",
-        "English-language book · 64 pages · 10 × 15 cm · colour printing."
+        "The first edition, in English, has 64 pages; all 54 copies printed in Brazil were distributed. The revised and expanded second edition in Portuguese has 174 pages and was released in hardcover in December 2026."
       ],
       [
         "Publisher",
@@ -483,7 +483,7 @@
       ],
       [
         "Publishing from Brazil",
-        "The work is written in English from Brazilian research, landscapes and problems, seeking readers beyond a single academic community."
+        "The first edition was published in English. A revised and expanded Brazilian second edition was released in Portuguese in December 2026; each edition follows its own publishing path."
       ]
     ],
     "reviewTitle": "Reviews, interviews and programming",
@@ -567,7 +567,7 @@
       [
         "22–25 Oct 2026 · SHOT · Johns Hopkins",
         "The Environments of Technology",
-        "An accepted session co-organised and commented by Maria Carolina Fóscolo on infrastructure, materiality, evidence and expertise."
+        "Session held in October 2026, co-organised and commented by Maria Carolina Fóscolo, on infrastructure, materiality, evidence and expertise."
       ],
       [
         "31 Mar–3 Apr 2027 · ASEH · Richmond",
@@ -736,7 +736,7 @@
     "priceLabel": "Brazilian print price",
     "price": "R$ 78.90",
     "orderTerms": "Direct orders by email or Instagram. A 50% deposit (R$ 39.45) reserves a copy.",
-    "ebookText": "The Kindle edition is available on Amazon Brazil and Amazon.com. Local prices may vary by store.",
+    "ebookText": "The Portuguese Kindle edition is available on Amazon Brazil and Amazon.com. Prices may vary by store.",
     "detailsCta": "Explore the Portuguese edition",
     "orderCta": "Order the hardcover by email",
     "ebookBrazilCta": "Find the e-book on Amazon Brazil",

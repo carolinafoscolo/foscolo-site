@@ -66,8 +66,8 @@
     "saleIntro": "修订增补版汇集历史随笔、研究、诗歌与影像，为174页精装本。",
     "researchTitle": "研究不会停在书页里。",
     "researchIntro": "档案、公共卫生、科学、地域与公共史共同塑造出版社的目录。网站呈现问题与传播路径，但不公开尚未发表的手稿与原作。",
-    "latestTitle": "最新内容与下一步",
-    "latestIntro": "刚刚进入档案的内容，以及即将开始流通的工作。",
+    "latestTitle": "编辑手记文章与档案",
+    "latestIntro": "按发布日期整理的编辑手记文章与记录。",
     "latestCta": "查看现在正在发生什么",
     "topicsTitle": "从一个主题进入",
     "topicsIntro": "档案不仅可以按页面类型浏览，也可以从反复出现的问题和主题进入。",
@@ -423,9 +423,9 @@
     "title": "Maria Carolina\nFóscolo",
     "intro": "作者、编辑、米纳斯吉拉斯联邦大学历史专业本科生。在巴西贝洛奥里藏特生活与工作。",
     "paragraphs": [
-      "她的研究联系健康史、组织研究、记忆与口述历史。2023至2026年，她在 FACE/UFMG 参与本科研究，考察 Hospital Eduardo de Menezes 及机构对公共卫生危机的应对。",
+      "她的研究联系健康史、机构、记忆与口述历史。2022年12月至2025年11月，她获得 CNPq/UFMG 本科研究资助，研究 Hospital Eduardo de Menezes（FHEMIG）的机构史及其对卫生危机的应对。",
       "她创立了 Fóscolo & Company Edições，并著有 Notes on Care, Risk & Knowledge。在 Todos ou nenhum? 第一卷中，诗歌与文学随笔将物质、身体与知识联系起来。",
-      "她的工作还涉及教师培养、文化导览与研究的公共传播。"
+      "她的工作还涉及教师培养、文化导览与研究的公共传播。2026年，她在 Casa do Baile 完成文化教育与导览实习；该文化场馆隶属贝洛奥里藏特市文化基金会。"
     ],
     "researchTitle": "进行中的研究",
     "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 从历史角度研究分类、文献记录与科学知识传播。",
@@ -452,7 +452,7 @@
     "title": "阅读、介绍，\n与分享。",
     "intro": "供书评、访谈、文化活动及书店使用的出版信息、封面和试读。",
     "bioTitle": "作者简介",
-    "bio": "Maria Carolina Fóscolo 是作者、编辑及 UFMG 历史专业本科生，研究健康、机构、记忆与知识。她在贝洛奥里藏特创立 Fóscolo & Company Edições，著有 Notes on Care, Risk & Knowledge，以及筹备中的 Todos ou nenhum? 第一卷：A matéria aprende a respirar。",
+    "bio": "Maria Carolina Fóscolo 是作者、编辑及 UFMG 历史专业本科生。2022至2025年，她获得 CNPq/UFMG 本科研究资助，研究 Hospital Eduardo de Menezes（FHEMIG）的机构史及其对卫生危机的应对。她在贝洛奥里藏特创立 Fóscolo & Company Edições，著有 Notes on Care, Risk & Knowledge；Todos ou nenhum? 第一卷：A matéria aprende a respirar 正在筹备中。",
     "request": "如需访谈、评论用书、高清图像或出版信息，请联系出版社。",
     "todosNote": "书籍筹备中。所提供图像为编辑校样的扉页，并非最终封面。",
     "todosAsset": "查看校样扉页",
@@ -464,7 +464,7 @@
       ],
       [
         "巴西纸质版",
-        "英文 · 64页 · 10 × 15厘米 · 彩色印刷。"
+        "英文第一版共64页；在巴西印制的54册均已赠出。葡萄牙语修订增补第二版共174页，精装版于2026年12月发行。"
       ],
       [
         "出版社",
@@ -483,7 +483,7 @@
       ],
       [
         "从巴西出发的出版",
-        "作品以英文写成，却从巴西的研究、景观与问题出发，希望抵达单一学术共同体之外的读者。"
+        "第一版以英文出版。巴西修订增补第二版于2026年12月以葡萄牙语发行；两个版本各有自己的出版与传播路径。"
       ]
     ],
     "reviewTitle": "书评、采访与文化活动",
@@ -567,7 +567,7 @@
       [
         "2026年10月22–25日 · SHOT · Johns Hopkins",
         "The Environments of Technology",
-        "已获接受的专题，由 Maria Carolina Fóscolo 共同组织并担任评论，讨论基础设施、物质性、证据与专业知识。"
+        "该专题于2026年10月举行，由 Maria Carolina Fóscolo 共同组织并担任评论，讨论基础设施、物质性、证据与专业知识。"
       ],
       [
         "2027年3月31日–4月3日 · ASEH · Richmond",
@@ -736,7 +736,7 @@
     "priceLabel": "巴西纸质版价格",
     "price": "R$ 78,90",
     "orderTerms": "可通过电子邮件或 Instagram 直接订购。支付 50% 定金（R$ 39,45）即可预留一本。",
-    "ebookText": "Kindle 电子书可在 Amazon 的 Kindle 商店购买。各商店价格可能不同。",
+    "ebookText": "葡萄牙语 Kindle 电子书可在 Amazon Brazil 与 Amazon.com 购买。价格可能因商店而异。",
     "detailsCta": "了解葡萄牙语第二版",
     "orderCta": "通过电子邮件订购精装版",
     "ebookBrazilCta": "在 Amazon Brazil 查找电子书",
