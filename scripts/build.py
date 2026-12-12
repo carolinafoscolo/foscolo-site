@@ -12,6 +12,8 @@ EMAIL = 'contato@foscolo.com.br'
 AMAZON_EN_PAPERBACK = 'https://www.amazon.com/dp/6502080553'
 AMAZON_BR_SEARCH = 'https://www.amazon.com.br/s?k=Notas+sobre+cuidado%2C+risco+e+conhecimento+Maria+Carolina+F%C3%B3scolo+Gomes'
 AMAZON_US_SEARCH = 'https://www.amazon.com/s?k=Notas+sobre+cuidado%2C+risco+e+conhecimento+Maria+Carolina+F%C3%B3scolo+Gomes'
+# Compatibility name: this now points to the Portuguese second-edition ebook search.
+BR = AMAZON_BR_SEARCH
 INSTAGRAM = 'https://www.instagram.com/foscolocompany/'
 
 ROUTES = {
