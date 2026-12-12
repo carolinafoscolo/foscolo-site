@@ -55,8 +55,8 @@
     "intro": "An independent publisher in Belo Horizonte, Brazil. Books, images and research finding new ways to reach readers.",
     "feature": "A new book in preparation",
     "featureText": "Thirteen poems and three literary chronicles. Iron, glass, flight, light and paper open questions about bodies, knowledge and transformation.",
-    "catalogTitle": "Two books. Many ways in.",
-    "catalogIntro": "Research, poetry, essays and images: explore our books and work in preparation.",
+    "catalogTitle": "Three books. Many ways in.",
+    "catalogIntro": "The catalogue brings together an expanded Portuguese edition, the first English-language edition, and a book of poetry and literary essays in preparation.",
     "journalTitle": "The work between the pages",
     "journalIntro": "Editorial choices, reading notes and relationships between images. Follow how books take shape.",
     "aboutTitle": "From Belo Horizonte,\ntowards new readings.",
@@ -206,7 +206,7 @@
   },
   "catalog": {
     "title": "Books with more\nthan one way in.",
-    "intro": "Research, literature and images. Each book has a dedicated page with an introduction, reading materials and publication status.",
+    "intro": "Three books, three editorial paths: the expanded Portuguese edition, the first English-language edition, and Todos ou nenhum? — Book I, in preparation.",
     "linesTitle": "Intersecting interests",
     "lines": [
       [
@@ -224,7 +224,7 @@
     ],
     "availableLabel": "Available now",
     "featureTitle": "Discover the second edition in Portuguese.",
-    "featureText": "Notas sobre cuidado, risco e conhecimento returns in a revised and expanded edition. The 174-page hardcover can be ordered directly from the publisher.",
+    "featureText": "This is more than a translation: the Portuguese edition was revised and expanded as a book in its own right. It brings historical essays, research, poems and images together in a 174-page hardcover.",
     "sampleCta": "Open the sample",
     "nextLabel": "In preparation",
     "nextTitle": "The next book is already taking shape.",
@@ -424,11 +424,11 @@
     "intro": "Author, editor and undergraduate History student at the Federal University of Minas Gerais. Based in Belo Horizonte, Brazil.",
     "paragraphs": [
       "Her research brings together the history of health, institutions, memory and oral history. From December 2022 to November 2025, she held a CNPq/UFMG undergraduate research fellowship on the institutional history of Hospital Eduardo de Menezes (FHEMIG) and responses to health crises.",
-      "She founded Fóscolo & Company Edições and wrote Notes on Care, Risk & Knowledge. In Todos ou nenhum? — Book I, poetry and literary chronicles bring matter, bodies and knowledge into conversation.",
+      "She founded Fóscolo & Company Edições and has published three books: the expanded Portuguese edition of Notas sobre cuidado, risco e conhecimento; its first edition in English, Notes on Care, Risk & Knowledge; and Todos ou nenhum? — Book I, in preparation. The two Notes editions are distinct works, with their own texts, languages and editorial paths.",
       "Her work also includes teacher training, cultural mediation and public communication of research. In 2026, she completed a cultural education and mediation internship at Casa do Baile, part of Belo Horizonte’s Municipal Culture Foundation."
     ],
     "researchTitle": "Research in progress",
-    "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 examines the history of classification, documentation and the circulation of scientific knowledge.",
+    "researchText": "“I Have Sent You the Bill”: Who Could Act on Plague News in London, 1593? is a developing project on letters, the circulation of plague news and what recipients could do with that information in 1593 London.",
     "orcid": "View ORCID",
     "workTitle": "Fields of work",
     "workItems": [
@@ -446,13 +446,13 @@
       ]
     ],
     "circulationTitle": "Research in circulation",
-    "circulationText": "Recent presentations and projects include UCL Institute of the Americas, SHOT and ASEH, connecting health, science, environment and public history."
+    "circulationText": "In 2026, she presented research at UCL Institute of the Americas and SHOT, including three SHOT panels. A paper on Avelino Fóscolo was accepted for ASEH 2027 in Richmond, bringing together histories of health, science, environment and public history."
   },
   "press": {
     "title": "To read, introduce\nand share.",
     "intro": "Editorial information, covers and samples for reviews, interviews, cultural programmes and bookshops.",
     "bioTitle": "Short biography",
-    "bio": "Maria Carolina Fóscolo is an author, editor and undergraduate History student at UFMG. From 2022 to 2025, she held a CNPq/UFMG research fellowship on the institutional history of Hospital Eduardo de Menezes (FHEMIG) and responses to health crises. She founded Fóscolo & Company Edições in Belo Horizonte and wrote Notes on Care, Risk & Knowledge; Todos ou nenhum? — Book I: A matéria aprende a respirar is in preparation.",
+    "bio": "Maria Carolina Fóscolo is an author, editor and undergraduate History student at UFMG. From 2022 to 2025, she conducted CNPq/UFMG research on the institutional history of Hospital Eduardo de Menezes (FHEMIG) and responses to health crises. In 2026, she completed an education and cultural mediation internship at Casa do Baile. She founded Fóscolo & Company Edições and published the expanded Portuguese edition of Notas sobre cuidado, risco e conhecimento and its first edition in English, Notes on Care, Risk & Knowledge. Her third book, Todos ou nenhum? — Book I: A matéria aprende a respirar, is in preparation.",
     "request": "For interviews, review copies, high-resolution images or release information, contact the publisher.",
     "todosNote": "In preparation. The available image is the proof’s title page, not a final cover.",
     "todosAsset": "View proof title page",
@@ -460,7 +460,7 @@
     "facts": [
       [
         "Available work",
-        "Notes on Care, Risk & Knowledge · Maria Carolina Fóscolo Gomes · 2026."
+        "Three-book catalogue: Notas sobre cuidado, risco e conhecimento (expanded Portuguese edition, 174 pages); Notes on Care, Risk & Knowledge (first English edition, 64 pages; all 54 copies printed in Brazil distributed); and Todos ou nenhum? — Book I, in preparation."
       ],
       [
         "Brazilian print edition",
@@ -725,7 +725,7 @@
     "sectionTitle": "The second edition in Portuguese",
     "title": "Notas sobre cuidado, risco e conhecimento",
     "subtitle": "Historical essays, research, poetry and images from Brazil",
-    "summary": "Revised and expanded second Brazilian edition, in Portuguese. Historical essays, research, poems and images follow the production of health knowledge in Brazil, institutional life, and forms of care that persist beyond crises.",
+    "summary": "A distinct work, revised and expanded in Portuguese—not a straightforward translation of the inaugural English edition. Historical essays, research, poems and images bring together the production of health knowledge in Brazil, institutional life and forms of care that persist beyond crises.",
     "status": "Launched on 8 December 2026",
     "formatLabel": "Format",
     "format": "Hardcover",
