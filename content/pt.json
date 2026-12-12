@@ -55,8 +55,8 @@
     "intro": "Uma editora independente em Belo Horizonte. Livros, imagens e pesquisas que encontram outras formas de chegar ao leitor.",
     "feature": "Uma nova obra em preparação",
     "featureText": "Treze poemas e três crônicas ensaísticas. Ferro, vidro, voo, luz e papel atravessam perguntas sobre corpo, conhecimento e transformação.",
-    "catalogTitle": "Duas obras. Muitas entradas.",
-    "catalogIntro": "Pesquisa, poesia, ensaio e imagem: conheça os livros e o que está sendo preparado.",
+    "catalogTitle": "Três livros. Muitas entradas.",
+    "catalogIntro": "O catálogo reúne a edição ampliada em português, a primeira edição em inglês e um livro de poesia e crônica em preparação.",
     "journalTitle": "O trabalho entre as páginas",
     "journalIntro": "Escolhas de edição, notas de leitura e relações entre imagens. Um espaço para acompanhar como os livros tomam forma.",
     "aboutTitle": "De Belo Horizonte,\npara outras leituras.",
@@ -78,8 +78,8 @@
     "description": "Pesquisa histórica, poemas e imagens se encontram em um livro sobre cuidado, risco e conhecimento. Como pessoas e instituições continuam quando os protocolos já não dão conta da experiência?",
     "sections": [
       [
-        "Pesquisa",
-        "Arquivos, história oral e instituições de saúde brasileiras abrem perguntas sobre memória, incerteza e responsabilidade pública."
+        "Pesquisa", 
+        "A história do Hospital Eduardo de Menezes (FHEMIG), os arquivos e a história oral percorrem crises de HIV/Aids, febre amarela, dengue, H1N1, Brumadinho e COVID-19, além da preparação para Ebola."
       ],
       [
         "Escrita",
@@ -206,7 +206,7 @@
   },
   "catalog": {
     "title": "Livros para entrar\npor mais de um lugar.",
-    "intro": "O catálogo reúne pesquisa, literatura e imagem. Cada obra tem uma página com apresentação, materiais de leitura e seu estágio de publicação.",
+    "intro": "Três livros, três percursos editoriais: a nova edição ampliada em português, a primeira edição em inglês e Todos ou nenhum? — Livro I, em preparação.",
     "linesTitle": "Linhas que se encontram",
     "lines": [
       [
@@ -224,7 +224,7 @@
     ],
     "availableLabel": "Disponível agora",
     "featureTitle": "Conheça a segunda edição em português.",
-    "featureText": "Notas sobre cuidado, risco e conhecimento chega em uma edição revista e ampliada. O livro de capa dura tem 174 páginas; exemplares podem ser encomendados diretamente à editora.",
+    "featureText": "Esta não é apenas uma tradução: a edição em português foi revista e ampliada como um livro próprio. Reúne ensaios históricos, pesquisa, poemas e imagens em 174 páginas de capa dura.",
     "sampleCta": "Abrir a amostra",
     "nextLabel": "Em preparação",
     "nextTitle": "O próximo livro já está tomando forma.",
@@ -336,7 +336,7 @@
     "manifestoTitle": "Algumas histórias não devem desaparecer.",
     "manifestoText": "Leia o manifesto que orienta o trabalho da editora.",
     "catalogTitle": "Um catálogo pequeno, construído para durar.",
-    "catalogText": "O catálogo atual começa com duas obras autorais e cresce devagar. A escala pequena permite tratar pesquisa, texto, imagem, fabricação e circulação como partes da mesma edição — sem transformar velocidade em critério de valor.",
+    "catalogText": "O catálogo apresenta três livros: a edição ampliada em português de Notas sobre cuidado, risco e conhecimento; a primeira edição em inglês, Notes on Care, Risk & Knowledge; e Todos ou nenhum? — Livro I, em preparação. As duas edições de Notes são obras distintas, cada uma com sua língua, extensão e trajetória editorial.",
     "methodTitle": "O que uma edição precisa sustentar",
     "methodItems": [
       [
@@ -392,27 +392,27 @@
         "Experiências de ensino e mediação cultural ajudam a pensar clareza, acesso e circulação para além da universidade."
       ]
     ],
-    "publicNote": "A atuação da fundadora em museus, ensino e história pública pertence às instituições em que é realizada; aparece aqui apenas como experiência que informa o método editorial da Fóscolo.",
-    "pathsTitle": "Três percursos, três estados",
-    "pathsIntro": "Nem tudo precisa estar no mesmo estágio para fazer parte de um catálogo. O importante é deixar claro o que já pode ser lido, o que está sendo preparado e o que continua como conversa editorial.",
+    "publicNote": "A Fóscolo apresenta seus projetos em diálogo com a pesquisa histórica, a educação, a mediação cultural e a história pública. Cada atividade mantém claros os limites entre o trabalho editorial e as instituições parceiras.",
+    "pathsTitle": "Três livros, três percursos",
+    "pathsIntro": "O catálogo distingue as duas edições de Notes como livros próprios e acompanha, ao lado delas, a preparação de uma nova obra literária.",
     "paths": [
       {
-        "status": "Publicado",
+        "status": "Publicado · edição ampliada",
+        "title": "Notas sobre cuidado, risco e conhecimento",
+        "text": "Obra em português, revista e ampliada, com 174 páginas em capa dura. Pesquisa histórica, ensaios, poemas e imagens em um novo percurso editorial.",
+        "target": "notes#portuguese-edition"
+      },
+      {
+        "status": "Publicado · primeira edição",
         "title": "Notes on Care, Risk & Knowledge",
-        "text": "Pesquisa histórica, fragmentos, poemas e fotografias transformados em uma primeira publicação disponível para leitura e compra.",
-        "target": "notes"
+        "text": "A edição inaugural em inglês tem 64 páginas. Os 54 exemplares impressos no Brasil foram distribuídos; os formatos internacionais seguem seus próprios anúncios.",
+        "target": "notes#english-first-edition"
       },
       {
         "status": "Em preparação",
         "title": "Todos ou nenhum? — Livro I",
-        "text": "Um original literário sendo trabalhado por sequência, matéria, imagem e ritmo sem abrir no site o texto ainda inédito.",
+        "text": "Um original literário trabalhado por sequência, matéria, imagem e ritmo, sem publicar no site o texto ainda inédito.",
         "target": "todos"
-      },
-      {
-        "status": "Em circulação",
-        "title": "Caderno & Repertório",
-        "text": "Reflexões, leituras e decisões editoriais que saem do fluxo das redes e ganham páginas permanentes para serem retomadas.",
-        "target": "journal"
       }
     ],
     "boundaryTitle": "Trabalhar em público não é publicar tudo.",
@@ -424,11 +424,11 @@
     "intro": "Autora, editora e graduanda em História na Universidade Federal de Minas Gerais. Vive e trabalha em Belo Horizonte.",
     "paragraphs": [
       "Sua pesquisa aproxima história da saúde, instituições, memória e história oral. Entre dezembro de 2022 e novembro de 2025, desenvolveu iniciação científica CNPq/UFMG sobre a história institucional do Hospital Eduardo de Menezes (FHEMIG) e respostas a crises sanitárias.",
-      "É fundadora da Fóscolo & Company Edições e autora de Notes on Care, Risk & Knowledge. Em Todos ou nenhum? — Livro I, trabalha com poesia e crônica ensaística, aproximando matéria, corpo e conhecimento.",
-      "Sua atuação também inclui formação docente, mediação cultural e comunicação pública da pesquisa. Em 2026, realizou estágio de educação e mediação cultural na Casa do Baile, equipamento da Fundação Municipal de Cultura de Belo Horizonte."
+      "É fundadora da Fóscolo & Company Edições e autora de três livros: a edição ampliada em português de Notas sobre cuidado, risco e conhecimento; sua primeira edição, em inglês, Notes on Care, Risk & Knowledge; e Todos ou nenhum? — Livro I, em preparação. As duas edições de Notes são obras distintas, com textos, línguas e trajetórias editoriais próprias.",
+      "Sua atuação também inclui formação docente, mediação cultural e comunicação pública da pesquisa. Em 2026, concluiu estágio de educação e mediação cultural na Casa do Baile, equipamento da Fundação Municipal de Cultura de Belo Horizonte."
     ],
     "researchTitle": "Pesquisa em andamento",
-    "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 investiga historicamente práticas de classificação, documentação e circulação do conhecimento científico.",
+    "researchText": "“I Have Sent You the Bill”: Who Could Act on Plague News in London, 1593? é um projeto em desenvolvimento sobre cartas, circulação de notícias de peste e as possibilidades de ação de quem recebia essas informações na Londres de 1593.",
     "orcid": "Consultar ORCID",
     "workTitle": "Linhas de trabalho",
     "workItems": [
@@ -446,25 +446,25 @@
       ]
     ],
     "circulationTitle": "Pesquisa em circulação",
-    "circulationText": "Apresentações e projetos recentes passam por UCL Institute of the Americas, SHOT e ASEH, conectando saúde, ciência, ambiente e história pública."
+    "circulationText": "Em 2026, apresentou pesquisas no UCL Institute of the Americas e no SHOT, em três mesas. Uma comunicação sobre Avelino Fóscolo foi aprovada para a ASEH 2027, em Richmond, conectando história da saúde, ciência, ambiente e história pública."
   },
   "press": {
     "title": "Para ler, apresentar\ne compartilhar.",
     "intro": "Informações editoriais, capas e amostras para resenhas, entrevistas, programação cultural e livrarias.",
     "bioTitle": "Biografia curta",
-    "bio": "Maria Carolina Fóscolo é autora, editora e graduanda em História pela UFMG. Entre 2022 e 2025, desenvolveu pesquisa de iniciação científica CNPq/UFMG sobre a história institucional do Hospital Eduardo de Menezes (FHEMIG) e respostas a crises sanitárias. Fundou a Fóscolo & Company Edições, em Belo Horizonte, e é autora de Notes on Care, Risk & Knowledge e do livro em preparação Todos ou nenhum? — Livro I: A matéria aprende a respirar.",
+    "bio": "Maria Carolina Fóscolo é autora, editora e graduanda em História pela UFMG. Entre 2022 e 2025, desenvolveu pesquisa CNPq/UFMG sobre a história institucional do Hospital Eduardo de Menezes (FHEMIG) e respostas a crises sanitárias. Em 2026, concluiu estágio de educação e mediação cultural na Casa do Baile. Fundou a Fóscolo & Company Edições e publicou a edição ampliada em português de Notas sobre cuidado, risco e conhecimento, além da primeira edição em inglês, Notes on Care, Risk & Knowledge. Seu terceiro livro, Todos ou nenhum? — Livro I: A matéria aprende a respirar, está em preparação.",
     "request": "Para entrevistas, exemplares de avaliação, imagens em alta resolução ou informações sobre lançamentos, escreva à editora.",
     "todosNote": "Livro em preparação. A imagem disponível é a folha de rosto da prova editorial, não uma capa final.",
     "todosAsset": "Ver folha de rosto da prova",
     "factsTitle": "Ficha rápida",
     "facts": [
       [
-        "Obra disponível",
-        "Notes on Care, Risk & Knowledge · Maria Carolina Fóscolo Gomes · 2026."
+        "Catálogo",
+        "Catálogo em três livros: Notas sobre cuidado, risco e conhecimento (edição ampliada em português, 174 páginas); Notes on Care, Risk & Knowledge (primeira edição, em inglês, 64 páginas; 54 exemplares impressos no Brasil já distribuídos); e Todos ou nenhum? — Livro I, em preparação."
       ],
       [
-        "Edição física brasileira",
-        "A primeira edição, em inglês, tem 64 páginas; os 54 exemplares impressos no Brasil foram distribuídos. A segunda edição, revista e ampliada em português, tem 174 páginas e saiu em capa dura em dezembro de 2026."
+        "Duas edições de Notes",
+        "A edição ampliada em português tem 174 páginas, capa dura e ISBN 978-65-02-49347-2; custa R$ 78,90 e pode ser encomendada diretamente. A primeira edição em inglês tem 64 páginas e os 54 exemplares impressos no Brasil já foram distribuídos."
       ],
       [
         "Editora",
@@ -725,7 +725,7 @@
     "sectionTitle": "A segunda edição em português",
     "title": "Notas sobre cuidado, risco e conhecimento",
     "subtitle": "Ensaios históricos, pesquisa, poemas e imagens do Brasil",
-    "summary": "Segunda edição brasileira, revista e ampliada, em português. Ensaios históricos, pesquisa, poemas e imagens acompanham a produção do conhecimento em saúde no Brasil, a vida das instituições e as formas de cuidado que persistem além das crises.",
+    "summary": "Uma obra autônoma, revista e ampliada em português — não uma simples tradução da edição inaugural em inglês. A pesquisa histórica que a atravessa passa por HIV/Aids, febre amarela, dengue, H1N1, preparação para Ebola, Brumadinho e COVID-19. Ensaios, poemas e imagens aproximam a produção do conhecimento em saúde no Brasil, a vida das instituições e as formas de cuidado que persistem além das crises.",
     "status": "Lançada em 8 de dezembro de 2026",
     "formatLabel": "Formato",
     "format": "Capa dura",
@@ -742,5 +742,63 @@
     "ebookBrazilCta": "Encontrar o e-book na Amazon Brasil",
     "ebookInternationalCta": "Encontrar o e-book na Amazon.com",
     "instagramCta": "Encomendar pelo Instagram"
-  }
+  },
+  "blogPosts": [
+    {
+      "key": "edition_editorial",
+      "publishDate": "2026-12-16",
+      "meta": "Caderno · 16 de dezembro de 2026",
+      "title": "A edição ampliada também começa uma nova história",
+      "intro": "A nova capa anuncia uma edição em português que ganhou corpo próprio: mais páginas, outros textos e um percurso editorial diferente da primeira edição em inglês.",
+      "desc": "Por que a edição ampliada em português deve ser lida como uma obra própria, e não como simples tradução.",
+      "paragraphs": [
+        "Quando a primeira edição de Notes on Care, Risk & Knowledge saiu em inglês, ela abriu um caminho de circulação para uma pesquisa feita a partir do Brasil. A edição brasileira ampliada não repete esse percurso. Em português, com 174 páginas e uma nova capa, ela reorganiza a obra e aproxima ensaios históricos, pesquisa, poemas e imagens.",
+        "As duas edições têm títulos, línguas e trajetórias diferentes. A primeira, em inglês, tem 64 páginas; os 54 exemplares impressos no Brasil foram distribuídos. A edição ampliada, Notas sobre cuidado, risco e conhecimento, foi preparada como um livro próprio, com ISBN 978-65-02-49347-2.",
+        "Essa distinção muda a maneira de apresentar o catálogo. A edição em português não é apenas uma tradução posterior: é um novo livro, com outra forma de leitura. A nova capa é a primeira entrada para essa história, que continua nas páginas e nas relações entre pesquisa, escrita e imagem.",
+        "A edição física em capa dura custa R$ 78,90. Encomendas podem ser feitas por e-mail; a reserva é confirmada com sinal de 50% (R$ 39,45)."
+      ]
+    },
+    {
+      "key": "form_editorial",
+      "publishDate": "2026-12-29",
+      "meta": "Caderno · 29 de dezembro de 2026",
+      "title": "Quando a pesquisa vira livro, o que precisa permanecer?",
+      "intro": "Um trabalho de história pode ser publicado sem se reduzir ao formato de um artigo. A edição aproxima arquivo, reflexão, poema, fragmento e fotografia sem fazer de um deles a legenda dos demais.",
+      "desc": "Sobre as escolhas de forma que conectam pesquisa histórica, escrita e imagem na edição ampliada.",
+      "paragraphs": [
+        "A pesquisa histórica precisa de evidências, contexto e responsabilidade com as fontes. Mas um livro que nasce da pesquisa também pode perguntar o que acontece quando o conhecimento encontra a experiência: o que protocolos registram, o que as instituições conseguem guardar e o que permanece difícil de resumir.",
+        "Em Notas sobre cuidado, risco e conhecimento, ensaios e materiais de pesquisa convivem com poemas, fragmentos e imagens. A escolha não transforma a fotografia em ilustração nem o poema em conclusão. Cada forma mantém seu modo de observar e, ao lado das outras, altera o ritmo da leitura.",
+        "A edição ampliada trabalha essa convivência como estrutura. A sequência, os intervalos e as mudanças de registro oferecem mais de uma entrada para pensar saúde, memória institucional e cuidado. O leitor pode acompanhar um argumento ou deter-se numa imagem sem que o livro obrigue tudo a caber numa única explicação.",
+        "Essa forma editorial não encerra a pesquisa. Ela prepara uma situação nova para que as perguntas circulem entre leitores e encontrem experiências que não estavam presentes na mesa de edição."
+      ]
+    },
+    {
+      "key": "research_editorial",
+      "publishDate": "2027-01-12",
+      "meta": "Caderno · 12 de janeiro de 2027",
+      "title": "Um hospital, muitas crises: como a memória institucional se constrói",
+      "intro": "A pesquisa sobre o Hospital Eduardo de Menezes acompanha diferentes momentos em que profissionais, pacientes e instituições precisaram produzir conhecimento em condições de incerteza.",
+      "desc": "Um percurso pela pesquisa de história oral e pelas crises sanitárias que alimentam a escrita da editora.",
+      "paragraphs": [
+        "Entre 2022 e 2025, uma pesquisa de iniciação científica CNPq/UFMG investigou a história institucional do Hospital Eduardo de Menezes, da FHEMIG. O trabalho reuniu entrevistas, documentos e registros de diferentes períodos para compreender como a experiência de uma instituição de saúde se transforma em memória.",
+        "HIV/Aids, dengue, H1N1, febre amarela, a preparação para Ebola, Brumadinho e COVID-19 aparecem como situações distintas, não como uma sequência única. Em cada uma, mudam as pessoas envolvidas, os protocolos disponíveis e as formas de reconhecer um risco ou agir diante dele.",
+        "A história oral permite acompanhar decisões e relações de trabalho a partir de quem as viveu. Quando essas entrevistas são lidas ao lado de arquivos institucionais, ficam visíveis tanto as continuidades quanto os desacordos: o que se lembra, o que se registra e o que uma crise torna difícil dizer.",
+        "Parte dessas perguntas atravessa Notas sobre cuidado, risco e conhecimento. O livro não substitui o arquivo nem resume toda a pesquisa; ele oferece outra forma para que algumas de suas questões circulem publicamente."
+      ]
+    },
+    {
+      "key": "plague_editorial",
+      "publishDate": "2027-01-26",
+      "meta": "Caderno · 26 de janeiro de 2027",
+      "title": "Quem podia agir quando chegava a notícia da peste?",
+      "intro": "Um novo projeto acompanha cartas e notícias de peste em Londres, em 1593, para entender como a informação chegava às casas e que ações se tornavam possíveis para quem a recebia.",
+      "desc": "Apresentação de uma pesquisa em desenvolvimento sobre notícias de peste, cartas e possibilidades de ação em Londres em 1593.",
+      "paragraphs": [
+        "Uma notícia não produz a mesma ação para todo mundo. Em Londres, em 1593, informações sobre a peste circulavam por cartas, relações domésticas, obrigações profissionais e redes de confiança. O projeto pergunta quem recebia essas notícias, o que podia fazer com elas e quais limites moldavam cada resposta.",
+        "A investigação parte de cartas associadas a Bagot e Broughton, preservadas entre os manuscritos La.226, La.272 e La.274, e as aproxima de outros registros: correspondência política, Bills of Mortality, materiais do REED e o diário de Edward Alleyn. A comparação ajuda a reconstruir ritmos e escalas diferentes da informação.",
+        "O interesse não está em tratar a notícia como um aviso que simplesmente passa de uma pessoa a outra. É preciso observar como ela ganha credibilidade, entra numa casa, altera deslocamentos e se cruza com deveres de cuidado, trabalho e convivência.",
+        "Esse trabalho está em desenvolvimento. No Caderno, compartilhamos a pergunta e os caminhos de pesquisa; a leitura dos documentos e as interpretações completas permanecem vinculadas ao processo acadêmico e editorial."
+      ]
+    }
+  ]
 }
