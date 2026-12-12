@@ -32,7 +32,7 @@
     "press": "Press materials",
     "instagram": "Follow on Instagram",
     "edition": "Independent publishing · Belo Horizonte",
-    "updated": "Website edition · September 2026",
+    "updated": "Website edition · December 2026",
     "rights": "All rights reserved.",
     "contents": "In this book",
     "original": "Original text in Portuguese",
@@ -62,8 +62,8 @@
     "aboutTitle": "From Belo Horizonte,\ntowards new readings.",
     "aboutText": "Fóscolo & Company Edições brings together historical research, essays and literary creation. Each publication calls for its own form: a sequence of texts, an image, the rhythm of a page.",
     "saleEyebrow": "Available now",
-    "saleTitle": "One book can already leave this table.",
-    "saleIntro": "Notes on Care, Risk & Knowledge is the first available piece of a wider practice linking historical research, images and writing. The Brazilian print edition is in English, with 64 pages and colour printing.",
+    "saleTitle": "The second edition in Portuguese has arrived.",
+    "saleIntro": "A revised and expanded edition brings historical essays, research, poems and images together in a 174-page hardcover.",
     "researchTitle": "The research continues beyond the books.",
     "researchIntro": "Archives, public health, science, place and public history feed the catalogue. The site shows questions and routes of circulation without publishing manuscripts that are still unpublished.",
     "latestTitle": "Latest & next movements",
@@ -90,10 +90,10 @@
         "Landscapes and visual records take part in the inquiry, attending to what remains at the margins."
       ]
     ],
-    "brTitle": "Brazilian print edition",
-    "brText": "An English-language book with 64 interior pages, a 10 × 15 cm format and colour printing. The cover depicts a landscape of Pampulha.",
+    "brTitle": "First edition in English — Brazilian print run distributed",
+    "brText": "The first edition was published in English in a compact 64-page format. All 54 copies printed in Brazil have been distributed. Digital and international print editions have separate listings on Amazon.com.",
     "internationalTitle": "International editions",
-    "internationalText": "Kindle, paperback and hardcover have separate listings. Page count, binding, ISBN and availability depend on the edition.",
+    "internationalText": "The English-language Kindle, paperback and hardcover editions have separate Amazon.com listings; format, price and availability vary.",
     "languageLabel": "Book language",
     "languageValue": "English",
     "authorLabel": "Author",
@@ -103,7 +103,7 @@
     "pagesValue": "64 pages",
     "sizeLabel": "Brazilian format",
     "sampleTitle": "Open a few pages",
-    "sampleText": "A selection of research, poetry and photography offers a way into the book. The sample is from the international edition.",
+    "sampleText": "A selection of research, poetry and photography offers a way into the first, English-language edition.",
     "readerTitle": "Who might find a way in",
     "readerItems": [
       [
@@ -119,8 +119,8 @@
         "For readers looking for an English-language work built from Brazilian questions, landscapes and experiences."
       ]
     ],
-    "buyTitle": "Take the book into another reading.",
-    "buyText": "The Brazilian print edition is available through Amazon Brazil. Current price, stock and delivery estimates are shown on the listing.",
+    "buyTitle": "Order the second edition in Portuguese.",
+    "buyText": "The 174-page Brazilian hardcover is R$ 78.90. A 50% deposit (R$ 39.45) reserves a copy. Contact the publisher to arrange an order.",
     "formTitle": "Why does this book take this form?",
     "formIntro": "The research could have become only an article. The editorial choice was to keep different ways of knowing visible within the same publication.",
     "formItems": [
@@ -141,7 +141,8 @@
     "continueText": "The book opens onto a larger practice of research, circulation and editorial form. The website keeps those layers available without turning the book into a summary of itself.",
     "researchCta": "Explore research & circulation",
     "journalCta": "Enter the Journal",
-    "pressCta": "Open the press kit"
+    "pressCta": "Open the press kit",
+    "firstEditionNote": "All 54 copies printed in Brazil have been distributed. See Amazon.com for the international English-language edition."
   },
   "todos": {
     "subtitle": "Book I · A matéria aprende a respirar",
@@ -222,8 +223,8 @@
       ]
     ],
     "availableLabel": "Available now",
-    "featureTitle": "Begin with the book that can already circulate.",
-    "featureText": "Notes on Care, Risk & Knowledge is Fóscolo’s first available publication. Historical research, poems, fragments and photographs move through a shared question: what do we do when care, risk and knowledge no longer fit inside a single language?",
+    "featureTitle": "Discover the second edition in Portuguese.",
+    "featureText": "Notas sobre cuidado, risco e conhecimento returns in a revised and expanded edition. The 174-page hardcover can be ordered directly from the publisher.",
     "sampleCta": "Open the sample",
     "nextLabel": "In preparation",
     "nextTitle": "The next book is already taking shape.",
@@ -488,8 +489,8 @@
     "reviewTitle": "Reviews, interviews and programming",
     "reviewText": "To ask about review-copy availability, request high-resolution images, or propose an interview, reading, panel or cultural programme, contact the publisher.",
     "buyTitle": "For readers",
-    "buyText": "The Brazilian print edition of Notes on Care, Risk & Knowledge can be explored and purchased through Amazon Brazil. Current price, stock and delivery are shown on the listing.",
-    "buyCta": "View the book on Amazon Brazil",
+    "buyText": "The English-language first edition is available internationally in digital and print formats through Amazon.com. The Portuguese hardcover edition is presented on this site and ordered directly from the publisher.",
+    "buyCta": "View the English edition on Amazon.com",
     "unpublishedNote": "Todos ou nenhum? — Book I remains in preparation. Press materials include only editorial information and images already intended for publicity; the unpublished manuscript is not made available on the website."
   },
   "contact": {
@@ -656,12 +657,12 @@
     "nav": "Now",
     "title": "What is happening now.",
     "intro": "A short view of the work in motion: what can already be read, what is on the editorial table, which questions remain open and where the research circulates next.",
-    "availableTitle": "Available to read",
+    "availableTitle": "New edition available",
     "editingTitle": "On the editorial table",
     "researchTitle": "Research in progress",
     "circulationTitle": "Next circulation",
     "latestTitle": "Latest Journal entry",
-    "updated": "September 2026",
+    "updated": "December 2026",
     "bookCta": "Explore the book",
     "processCta": "Follow the process",
     "researchCta": "Explore research & circulation",
@@ -719,5 +720,27 @@
         "desc": "What happens when books, ideas and research leave their table of origin."
       }
     ]
+  },
+  "secondEdition": {
+    "sectionTitle": "The second edition in Portuguese",
+    "title": "Notas sobre cuidado, risco e conhecimento",
+    "subtitle": "Historical essays, research, poetry and images from Brazil",
+    "summary": "Revised and expanded second Brazilian edition, in Portuguese. Historical essays, research, poems and images follow the production of health knowledge in Brazil, institutional life, and forms of care that persist beyond crises.",
+    "status": "Launched on 8 December 2026",
+    "formatLabel": "Format",
+    "format": "Hardcover",
+    "pagesLabel": "Extent",
+    "pages": "174 pages",
+    "isbnLabel": "ISBN",
+    "isbn": "978-65-02-49347-2",
+    "priceLabel": "Brazilian print price",
+    "price": "R$ 78.90",
+    "orderTerms": "Direct orders by email or Instagram. A 50% deposit (R$ 39.45) reserves a copy.",
+    "ebookText": "The Kindle edition is available on Amazon Brazil and Amazon.com. Local prices may vary by store.",
+    "detailsCta": "Explore the Portuguese edition",
+    "orderCta": "Order the hardcover by email",
+    "ebookBrazilCta": "Find the e-book on Amazon Brazil",
+    "ebookInternationalCta": "Find the e-book on Amazon.com",
+    "instagramCta": "Order through Instagram"
   }
 }

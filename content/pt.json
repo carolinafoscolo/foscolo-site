@@ -32,7 +32,7 @@
     "press": "Materiais de imprensa",
     "instagram": "Acompanhe no Instagram",
     "edition": "Edição independente · Belo Horizonte",
-    "updated": "Edição do site · setembro de 2026",
+    "updated": "Edição do site · dezembro de 2026",
     "rights": "Todos os direitos reservados.",
     "contents": "Neste livro",
     "original": "Texto original em português",
@@ -62,8 +62,8 @@
     "aboutTitle": "De Belo Horizonte,\npara outras leituras.",
     "aboutText": "A Fóscolo & Company Edições aproxima pesquisa histórica, escrita ensaística e criação literária. Cada publicação pede uma forma: a ordem dos textos, uma imagem, o ritmo de uma página.",
     "saleEyebrow": "Disponível agora",
-    "saleTitle": "Um livro já pode sair daqui.",
-    "saleIntro": "Notes on Care, Risk & Knowledge é a primeira peça disponível de um trabalho que atravessa pesquisa histórica, imagem e escrita. A edição física brasileira está em inglês, com 64 páginas e impressão colorida.",
+    "saleTitle": "A segunda edição em português já chegou.",
+    "saleIntro": "A edição revista e ampliada reúne ensaios históricos, pesquisa, poemas e imagens em um livro de capa dura com 174 páginas.",
     "researchTitle": "A pesquisa continua fora dos livros.",
     "researchIntro": "Arquivos, saúde pública, ciência, território e história pública alimentam o catálogo. O site mostra as perguntas e os caminhos de circulação sem abrir manuscritos ainda inéditos.",
     "latestTitle": "Novidades & próximos movimentos",
@@ -90,10 +90,10 @@
         "Paisagens e registros visuais participam da investigação. São outra maneira de observar o que permanece nas margens."
       ]
     ],
-    "brTitle": "Edição física brasileira",
-    "brText": "Livro em inglês, com miolo de 64 páginas, formato 10 × 15 cm e impressão colorida. A capa apresenta uma paisagem da Pampulha.",
+    "brTitle": "Primeira edição em inglês — tiragem brasileira distribuída",
+    "brText": "A primeira edição, em inglês, foi impressa no Brasil em formato compacto de 64 páginas. Os 54 exemplares brasileiros já foram integralmente distribuídos. As versões digitais e físicas internacionais têm anúncios próprios na Amazon.com.",
     "internationalTitle": "Edições internacionais",
-    "internationalText": "Kindle, brochura e capa dura têm anúncios próprios. Paginação, acabamento, ISBN e disponibilidade variam conforme a edição.",
+    "internationalText": "As edições Kindle, brochura e capa dura do livro em inglês têm anúncios próprios na Amazon.com; formato, preço e disponibilidade variam.",
     "languageLabel": "Idioma do livro",
     "languageValue": "Inglês",
     "authorLabel": "Autora",
@@ -103,7 +103,7 @@
     "pagesValue": "64 páginas",
     "sizeLabel": "Formato brasileiro",
     "sampleTitle": "Abra algumas páginas",
-    "sampleText": "Uma seleção de pesquisa, poesia e fotografia oferece uma entrada no livro. O conteúdo da amostra corresponde à edição internacional.",
+    "sampleText": "Uma seleção de pesquisa, poesia e fotografia oferece uma entrada na primeira edição, publicada em inglês.",
     "readerTitle": "Para quem este livro pode abrir uma porta",
     "readerItems": [
       [
@@ -119,8 +119,8 @@
         "Para quem procura uma obra escrita em inglês a partir de perguntas, paisagens e experiências brasileiras."
       ]
     ],
-    "buyTitle": "Leve o livro para outra leitura.",
-    "buyText": "A edição física brasileira está disponível pela Amazon Brasil. Preço, estoque e entrega são informados diretamente no anúncio.",
+    "buyTitle": "Encomende a segunda edição em português.",
+    "buyText": "A edição física em capa dura, com 174 páginas, custa R$ 78,90. A reserva é confirmada mediante sinal de 50% (R$ 39,45). Escreva à editora para combinar a encomenda.",
     "formTitle": "Por que este livro tem esta forma?",
     "formIntro": "A pesquisa poderia ter virado apenas um artigo. A escolha foi manter diferentes modos de saber visíveis na mesma publicação.",
     "formItems": [
@@ -141,7 +141,8 @@
     "continueText": "O livro é uma porta para um trabalho maior sobre pesquisa, circulação e forma editorial. O site mantém essas camadas abertas sem transformar o livro em resumo de si mesmo.",
     "researchCta": "Ver pesquisa & circulação",
     "journalCta": "Entrar no Caderno",
-    "pressCta": "Abrir o press kit"
+    "pressCta": "Abrir o press kit",
+    "firstEditionNote": "Os 54 exemplares impressos no Brasil já foram integralmente distribuídos. Para a edição internacional em inglês, consulte os anúncios próprios na Amazon.com."
   },
   "todos": {
     "subtitle": "Livro I · A matéria aprende a respirar",
@@ -222,8 +223,8 @@
       ]
     ],
     "availableLabel": "Disponível agora",
-    "featureTitle": "Comece pelo livro que já pode circular.",
-    "featureText": "Notes on Care, Risk & Knowledge é a primeira publicação disponível da Fóscolo. Pesquisa histórica, poemas, fragmentos e fotografias atravessam uma pergunta comum: o que fazemos quando cuidado, risco e conhecimento deixam de caber em uma única linguagem?",
+    "featureTitle": "Conheça a segunda edição em português.",
+    "featureText": "Notas sobre cuidado, risco e conhecimento chega em uma edição revista e ampliada. O livro de capa dura tem 174 páginas; exemplares podem ser encomendados diretamente à editora.",
     "sampleCta": "Abrir a amostra",
     "nextLabel": "Em preparação",
     "nextTitle": "O próximo livro já está tomando forma.",
@@ -488,8 +489,8 @@
     "reviewTitle": "Resenhas, entrevistas e programação",
     "reviewText": "Para consultar disponibilidade de exemplar de avaliação, solicitar imagens em alta resolução, propor entrevista, leitura, mesa ou programação cultural, escreva à editora.",
     "buyTitle": "Para leitores",
-    "buyText": "A edição física brasileira de Notes on Care, Risk & Knowledge pode ser conhecida e adquirida pela Amazon Brasil. Preço, estoque e entrega são informados no anúncio.",
-    "buyCta": "Ver o livro na Amazon Brasil",
+    "buyText": "A edição em inglês, publicada internacionalmente em formatos digitais e impressos, está disponível na Amazon.com. A edição em português é apresentada nesta página e encomendada diretamente à editora.",
+    "buyCta": "Ver a edição em inglês na Amazon.com",
     "unpublishedNote": "Todos ou nenhum? — Livro I permanece em preparação. Materiais de imprensa apresentam apenas informações editoriais e imagens já destinadas à divulgação; o original inédito não é disponibilizado no site."
   },
   "contact": {
@@ -656,12 +657,12 @@
     "nav": "Agora",
     "title": "O que está acontecendo agora.",
     "intro": "Um retrato curto do trabalho em andamento: o que já pode ser lido, o que está em edição, quais perguntas continuam abertas e para onde a pesquisa circula a seguir.",
-    "availableTitle": "Disponível para leitura",
+    "availableTitle": "Nova edição disponível",
     "editingTitle": "Na mesa de edição",
     "researchTitle": "Pesquisa em andamento",
     "circulationTitle": "Próximas circulações",
     "latestTitle": "Última entrada do Caderno",
-    "updated": "Setembro de 2026",
+    "updated": "Dezembro de 2026",
     "bookCta": "Conhecer o livro",
     "processCta": "Acompanhar o processo",
     "researchCta": "Ver pesquisa & circulação",
@@ -719,5 +720,27 @@
         "desc": "O que acontece quando livros, ideias e pesquisas deixam a mesa de origem."
       }
     ]
+  },
+  "secondEdition": {
+    "sectionTitle": "A segunda edição em português",
+    "title": "Notas sobre cuidado, risco e conhecimento",
+    "subtitle": "Ensaios históricos, pesquisa, poemas e imagens do Brasil",
+    "summary": "Segunda edição brasileira, revista e ampliada, em português. Ensaios históricos, pesquisa, poemas e imagens acompanham a produção do conhecimento em saúde no Brasil, a vida das instituições e as formas de cuidado que persistem além das crises.",
+    "status": "Lançada em 8 de dezembro de 2026",
+    "formatLabel": "Formato",
+    "format": "Capa dura",
+    "pagesLabel": "Extensão",
+    "pages": "174 páginas",
+    "isbnLabel": "ISBN",
+    "isbn": "978-65-02-49347-2",
+    "priceLabel": "Preço da edição física",
+    "price": "R$ 78,90",
+    "orderTerms": "Encomendas diretas por e-mail ou Instagram. A reserva é confirmada mediante sinal de 50% (R$ 39,45).",
+    "ebookText": "E-book disponível nas lojas Kindle da Amazon. O preço pode variar conforme a loja.",
+    "detailsCta": "Conheça a edição em português",
+    "orderCta": "Encomendar exemplar físico por e-mail",
+    "ebookBrazilCta": "Encontrar o e-book na Amazon Brasil",
+    "ebookInternationalCta": "Encontrar o e-book na Amazon.com",
+    "instagramCta": "Encomendar pelo Instagram"
   }
 }

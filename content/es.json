@@ -32,7 +32,7 @@
     "press": "Materiales de prensa",
     "instagram": "Seguir en Instagram",
     "edition": "Editorial independiente · Belo Horizonte",
-    "updated": "Edición del sitio · septiembre de 2026",
+    "updated": "Edición del sitio · diciembre de 2026",
     "rights": "Todos los derechos reservados.",
     "contents": "En este libro",
     "original": "Texto original en portugués",
@@ -62,8 +62,8 @@
     "aboutTitle": "Desde Belo Horizonte,\nhacia otras lecturas.",
     "aboutText": "Fóscolo & Company Edições reúne investigación histórica, escritura ensayística y creación literaria. Cada publicación necesita una forma: el orden de los textos, una imagen, el ritmo de una página.",
     "saleEyebrow": "Disponible ahora",
-    "saleTitle": "Un libro ya puede salir de esta mesa.",
-    "saleIntro": "Notes on Care, Risk & Knowledge es la primera pieza disponible de un trabajo más amplio entre investigación histórica, imagen y escritura. La edición física brasileña está en inglés, con 64 páginas e impresión a color.",
+    "saleTitle": "Ya llegó la segunda edición en portugués.",
+    "saleIntro": "La edición revisada y ampliada reúne ensayos históricos, investigación, poemas e imágenes en un libro de tapa dura con 174 páginas.",
     "researchTitle": "La investigación continúa fuera de los libros.",
     "researchIntro": "Archivos, salud pública, ciencia, territorio e historia pública alimentan el catálogo. El sitio muestra preguntas y trayectorias sin publicar manuscritos todavía inéditos.",
     "latestTitle": "Novedades & próximos movimientos",
@@ -90,10 +90,10 @@
         "Paisajes y registros visuales participan en la investigación y atienden a lo que permanece en los márgenes."
       ]
     ],
-    "brTitle": "Edición impresa brasileña",
-    "brText": "Libro en inglés, con 64 páginas interiores, formato de 10 × 15 cm e impresión a color. La cubierta presenta un paisaje de Pampulha.",
+    "brTitle": "Primera edición en inglés — tirada brasileña distribuida",
+    "brText": "La primera edición se publicó en inglés, en un formato compacto de 64 páginas. Los 54 ejemplares impresos en Brasil ya se distribuyeron por completo. Las ediciones digitales e impresas internacionales tienen anuncios propios en Amazon.com.",
     "internationalTitle": "Ediciones internacionales",
-    "internationalText": "Kindle, tapa blanda y tapa dura tienen anuncios propios. Paginación, acabado, ISBN y disponibilidad dependen de la edición.",
+    "internationalText": "Las ediciones Kindle, tapa blanda y tapa dura en inglés tienen anuncios propios en Amazon.com; el formato, el precio y la disponibilidad varían.",
     "languageLabel": "Idioma del libro",
     "languageValue": "Inglés",
     "authorLabel": "Autora",
@@ -103,7 +103,7 @@
     "pagesValue": "64 páginas",
     "sizeLabel": "Formato brasileño",
     "sampleTitle": "Abre algunas páginas",
-    "sampleText": "Una selección de investigación, poesía y fotografía ofrece una entrada al libro. La muestra corresponde a la edición internacional.",
+    "sampleText": "Una selección de investigación, poesía y fotografía ofrece una entrada a la primera edición, publicada en inglés.",
     "readerTitle": "Para quién puede abrir una puerta este libro",
     "readerItems": [
       [
@@ -119,8 +119,8 @@
         "Para quienes buscan una obra en inglés construida desde preguntas, paisajes y experiencias brasileñas."
       ]
     ],
-    "buyTitle": "Lleva el libro a otra lectura.",
-    "buyText": "La edición física brasileña está disponible en Amazon Brasil. El precio, las existencias y la entrega se informan directamente en el anuncio.",
+    "buyTitle": "Pide la segunda edición en portugués.",
+    "buyText": "La edición física en tapa dura, de 174 páginas, cuesta R$ 78,90. La reserva se confirma con una señal del 50% (R$ 39,45). Escribe a la editorial para coordinar el pedido.",
     "formTitle": "¿Por qué este libro tiene esta forma?",
     "formIntro": "La investigación podría haberse convertido solamente en un artículo. La decisión editorial fue mantener diferentes formas de saber visibles en una misma publicación.",
     "formItems": [
@@ -141,7 +141,8 @@
     "continueText": "El libro abre un trabajo mayor sobre investigación, circulación y forma editorial. El sitio mantiene esas capas disponibles sin convertir el libro en un resumen de sí mismo.",
     "researchCta": "Ver investigación & circulación",
     "journalCta": "Entrar en el Cuaderno",
-    "pressCta": "Abrir el press kit"
+    "pressCta": "Abrir el press kit",
+    "firstEditionNote": "Los 54 ejemplares impresos en Brasil ya se distribuyeron por completo. Consulta Amazon.com para la edición internacional en inglés."
   },
   "todos": {
     "subtitle": "Libro I · A matéria aprende a respirar",
@@ -222,8 +223,8 @@
       ]
     ],
     "availableLabel": "Disponible ahora",
-    "featureTitle": "Empiece por el libro que ya puede circular.",
-    "featureText": "Notes on Care, Risk & Knowledge es la primera publicación disponible de Fóscolo. Investigación histórica, poemas, fragmentos y fotografías atraviesan una pregunta común: ¿qué hacemos cuando cuidado, riesgo y conocimiento ya no caben en un solo lenguaje?",
+    "featureTitle": "Conoce la segunda edición en portugués.",
+    "featureText": "Notas sobre cuidado, risco e conhecimento regresa en una edición revisada y ampliada. El libro de tapa dura tiene 174 páginas y puede pedirse directamente a la editorial.",
     "sampleCta": "Abrir la muestra",
     "nextLabel": "En preparación",
     "nextTitle": "El próximo libro ya está tomando forma.",
@@ -488,8 +489,8 @@
     "reviewTitle": "Reseñas, entrevistas y programación",
     "reviewText": "Para consultar la disponibilidad de ejemplares de evaluación, solicitar imágenes en alta resolución o proponer entrevistas, lecturas, mesas o programación cultural, escriba a la editorial.",
     "buyTitle": "Para lectores",
-    "buyText": "La edición física brasileña de Notes on Care, Risk & Knowledge puede conocerse y adquirirse en Amazon Brasil. El precio, las existencias y la entrega se informan en el anuncio.",
-    "buyCta": "Ver el libro en Amazon Brasil",
+    "buyText": "La primera edición en inglés está disponible internacionalmente en formatos digital e impreso a través de Amazon.com. La edición brasileña en portugués se presenta en este sitio y se encarga directamente a la editorial.",
+    "buyCta": "Ver la edición en inglés en Amazon.com",
     "unpublishedNote": "Todos ou nenhum? — Libro I permanece en preparación. Los materiales de prensa presentan solamente información editorial e imágenes ya destinadas a la divulgación; el manuscrito inédito no se publica en el sitio."
   },
   "contact": {
@@ -656,12 +657,12 @@
     "nav": "Ahora",
     "title": "Lo que está ocurriendo ahora.",
     "intro": "Un retrato breve del trabajo en movimiento: qué ya puede leerse, qué está en la mesa de edición, qué preguntas siguen abiertas y hacia dónde circula la investigación.",
-    "availableTitle": "Disponible para leer",
+    "availableTitle": "Nueva edición disponible",
     "editingTitle": "En la mesa de edición",
     "researchTitle": "Investigación en curso",
     "circulationTitle": "Próximas circulaciones",
     "latestTitle": "Última entrada del Cuaderno",
-    "updated": "Septiembre de 2026",
+    "updated": "Diciembre de 2026",
     "bookCta": "Conocer el libro",
     "processCta": "Acompañar el proceso",
     "researchCta": "Ver investigación & circulación",
@@ -719,5 +720,27 @@
         "desc": "Lo que ocurre cuando libros, ideas e investigaciones dejan su mesa de origen."
       }
     ]
+  },
+  "secondEdition": {
+    "sectionTitle": "La segunda edición en portugués",
+    "title": "Notas sobre cuidado, risco e conhecimento",
+    "subtitle": "Ensayos históricos, investigación, poemas e imágenes de Brasil",
+    "summary": "Segunda edición brasileña, revisada y ampliada, en portugués. Ensayos históricos, investigación, poemas e imágenes siguen la producción de conocimiento en salud en Brasil, la vida institucional y las formas de cuidado que persisten más allá de las crisis.",
+    "status": "Lanzada el 8 de diciembre de 2026",
+    "formatLabel": "Formato",
+    "format": "Tapa dura",
+    "pagesLabel": "Extensión",
+    "pages": "174 páginas",
+    "isbnLabel": "ISBN",
+    "isbn": "978-65-02-49347-2",
+    "priceLabel": "Precio de la edición física",
+    "price": "R$ 78,90",
+    "orderTerms": "Pedidos directos por correo electrónico o Instagram. La reserva se confirma con una señal del 50% (R$ 39,45).",
+    "ebookText": "El e-book está disponible en las tiendas Kindle de Amazon. El precio puede variar según la tienda.",
+    "detailsCta": "Conocer la edición en portugués",
+    "orderCta": "Pedir la edición física por correo",
+    "ebookBrazilCta": "Encontrar el e-book en Amazon Brasil",
+    "ebookInternationalCta": "Encontrar el e-book en Amazon.com",
+    "instagramCta": "Pedir por Instagram"
   }
 }
