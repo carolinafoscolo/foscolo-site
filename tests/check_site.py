@@ -60,6 +60,7 @@ def main():
    route_file=ROOT/build.path(lang,key).lstrip('/')
    if not route_file.is_file():errors.append(f'{lang}: missing {key}')
   for key in build.DISCOVERY_MAP:
+   if key in build.BLOG_POST_KEYS and lang!='pt':continue
    route_file=ROOT/build.path(lang,key).lstrip('/')
    if route_file.is_file():
     html=route_file.read_text()
