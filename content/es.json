@@ -55,8 +55,8 @@
     "intro": "Una editorial independiente en Belo Horizonte, Brasil. Libros, imágenes e investigaciones que encuentran otras maneras de llegar al lector.",
     "feature": "Un nuevo libro en preparación",
     "featureText": "Trece poemas y tres crónicas ensayísticas sobre materia, cuerpo, conocimiento y transformación.",
-    "catalogTitle": "Dos obras. Muchas entradas.",
-    "catalogIntro": "Investigación, poesía, ensayo e imagen: conoce nuestros libros y el trabajo en preparación.",
+    "catalogTitle": "Tres libros. Muchas entradas.",
+    "catalogIntro": "El catálogo reúne la edición ampliada en portugués, la primera edición en inglés y un libro de poesía y crónica en preparación.",
     "journalTitle": "El trabajo entre las páginas",
     "journalIntro": "Decisiones editoriales, notas de lectura y relaciones entre imágenes. Sigue cómo toman forma los libros.",
     "aboutTitle": "Desde Belo Horizonte,\nhacia otras lecturas.",
@@ -206,7 +206,7 @@
   },
   "catalog": {
     "title": "Libros con más\nde una entrada.",
-    "intro": "Investigación, literatura e imagen. Cada obra tiene su presentación, materiales de lectura y estado de publicación.",
+    "intro": "Tres libros, tres recorridos editoriales: la edición ampliada en portugués, la primera edición en inglés y Todos ou nenhum? — Libro I, en preparación.",
     "linesTitle": "Líneas que se encuentran",
     "lines": [
       [
@@ -224,7 +224,7 @@
     ],
     "availableLabel": "Disponible ahora",
     "featureTitle": "Conoce la segunda edición en portugués.",
-    "featureText": "Notas sobre cuidado, risco e conhecimento regresa en una edición revisada y ampliada. El libro de tapa dura tiene 174 páginas y puede pedirse directamente a la editorial.",
+    "featureText": "No es solo una traducción: la edición en portugués fue revisada y ampliada como un libro propio. Reúne ensayos históricos, investigación, poemas e imágenes en 174 páginas de tapa dura.",
     "sampleCta": "Abrir la muestra",
     "nextLabel": "En preparación",
     "nextTitle": "El próximo libro ya está tomando forma.",
@@ -424,11 +424,11 @@
     "intro": "Autora, editora y estudiante de Historia en la Universidad Federal de Minas Gerais. Vive y trabaja en Belo Horizonte, Brasil.",
     "paragraphs": [
       "Su investigación reúne historia de la salud, instituciones, memoria e historia oral. Entre diciembre de 2022 y noviembre de 2025, desarrolló una beca de iniciación científica CNPq/UFMG sobre la historia institucional del Hospital Eduardo de Menezes (FHEMIG) y las respuestas a crisis sanitarias.",
-      "Fundó Fóscolo & Company Edições y es autora de Notes on Care, Risk & Knowledge. En Todos ou nenhum? — Libro I, la poesía y la crónica acercan materia, cuerpo y conocimiento.",
+      "Fundó Fóscolo & Company Edições y ha publicado tres libros: la edición ampliada en portugués de Notas sobre cuidado, risco e conhecimento; su primera edición en inglés, Notes on Care, Risk & Knowledge; y Todos ou nenhum? — Libro I, en preparación. Las dos ediciones de Notes son obras distintas, con textos, idiomas y trayectorias editoriales propias.",
       "Su trabajo también incluye formación docente, mediación cultural y comunicación pública de la investigación. En 2026 realizó una práctica de educación y mediación cultural en Casa do Baile, espacio de la Fundación Municipal de Cultura de Belo Horizonte."
     ],
     "researchTitle": "Investigación en curso",
-    "researchText": "From Isolate to Identity: Belém and the Making of Arbovirus Difference, 1954–1969 investiga históricamente la clasificación, la documentación y la circulación del conocimiento científico.",
+    "researchText": "“I Have Sent You the Bill”: Who Could Act on Plague News in London, 1593? es un proyecto en desarrollo sobre cartas, la circulación de noticias de peste y las acciones posibles para quienes las recibían en el Londres de 1593.",
     "orcid": "Consultar ORCID",
     "workTitle": "Líneas de trabajo",
     "workItems": [
@@ -446,7 +446,7 @@
       ]
     ],
     "circulationTitle": "Investigación en circulación",
-    "circulationText": "Presentaciones y proyectos recientes pasan por UCL Institute of the Americas, SHOT y ASEH, conectando salud, ciencia, ambiente e historia pública."
+    "circulationText": "En 2026 presentó investigaciones en el UCL Institute of the Americas y en SHOT, con participación en tres mesas de SHOT. Una comunicación sobre Avelino Fóscolo fue aceptada para ASEH 2027, en Richmond."
   },
   "press": {
     "title": "Para leer, presentar\ny compartir.",
@@ -459,8 +459,8 @@
     "factsTitle": "Ficha rápida",
     "facts": [
       [
-        "Obra disponible",
-        "Notes on Care, Risk & Knowledge · Maria Carolina Fóscolo Gomes · 2026."
+        "Catálogo",
+        "Tres libros: Notas sobre cuidado, risco e conhecimento (edición ampliada en portugués, 174 páginas); Notes on Care, Risk & Knowledge (primera edición en inglés, 64 páginas; los 54 ejemplares impresos en Brasil ya se distribuyeron); y Todos ou nenhum? — Libro I, en preparación."
       ],
       [
         "Edición impresa brasileña",
@@ -725,7 +725,7 @@
     "sectionTitle": "La segunda edición en portugués",
     "title": "Notas sobre cuidado, risco e conhecimento",
     "subtitle": "Ensayos históricos, investigación, poemas e imágenes de Brasil",
-    "summary": "Segunda edición brasileña, revisada y ampliada, en portugués. Ensayos históricos, investigación, poemas e imágenes siguen la producción de conocimiento en salud en Brasil, la vida institucional y las formas de cuidado que persisten más allá de las crisis.",
+    "summary": "Una obra autónoma, revisada y ampliada en portugués, no una simple traducción de la edición inaugural en inglés. Ensayos históricos, investigación, poemas e imágenes aproximan la producción de conocimiento en salud en Brasil, la vida institucional y las formas de cuidado que persisten más allá de las crisis.",
     "status": "Lanzada el 8 de diciembre de 2026",
     "formatLabel": "Formato",
     "format": "Tapa dura",
